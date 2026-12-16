@@ -1,0 +1,577 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "steinberg-cubasis-3-9",
+   "category": "updates",
+   "title": "Steinberg Cubasis 3.9",
+   "text": "Die mobile DAW erhält STEMS PRO V2, AUv3 MIDI Learn, Magneto-Bandsättigung und einen MIDI-Arpeggiator. Für Cubasis-3-Nutzer ist das Update gratis. Neu sind auch die Instrumente Tales und Terra Pulse.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/steinberg-releases-cubasis-3-9-with-new-instruments-and-production-bundle/"
+   },
+   "maker": {
+    "name": "Steinberg",
+    "url": "https://www.steinberg.net/"
+   }
+  },
+  {
+   "id": "waves-v17-9",
+   "category": "updates",
+   "title": "Waves V17.9",
+   "text": "Neue Toolbar, Synonymsuche für Presets und viele Bugfixes, etwa für leere Plugin-Fenster beim Cubase-Start.",
+   "source": {
+    "name": "Waves",
+    "url": "https://www.waves.com/downloads/release-notes"
+   }
+  },
+  {
+   "id": "xln-audio-addictive-drums-2",
+   "category": "updates",
+   "title": "XLN Audio Addictive Drums 2",
+   "text": "Neues Core-Kit, über 250 Presets, neuer Browser und Master-Bus. Das Upgrade kostet bis 15.02.2027 49 statt 79 USD.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/xln-audio-updates-addictive-drums-2-with-new-core-kit-and-250-and-presets-70570"
+   },
+   "maker": {
+    "name": "XLN",
+    "url": "https://www.xlnaudio.com/"
+   }
+  },
+  {
+   "id": "ssl-360-v2-2",
+   "category": "updates",
+   "title": "SSL 360° V2.2",
+   "text": "UF1 und UF8 bekommen eigene Bedienebenen für die Interfaces SSL 12 und SSL 18.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/solid-state-logic-announces-ssl-360-v2-2-update/"
+   },
+   "maker": {
+    "name": "SSL",
+    "url": "https://www.solidstatelogic.com/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "akai-mpc-3-11",
+   "category": "updates",
+   "title": "Akai MPC 3.11",
+   "text": "Das Gratis-Update für Hardware und Desktop-Version bringt intelligentes Sampling, mehr Synthese und neue Sequencer-Funktionen.",
+   "source": {
+    "name": "Bonedo",
+    "url": "https://www.bonedo.de/artikel/namm-2025-akai-mpc-3-update-ist-draussen/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "sonuscore-lux-orchestral-strings-1-2",
+   "category": "updates",
+   "title": "Sonuscore LUX Orchestral Strings 1.2",
+   "text": "Neue Molto-Espressivo-Aufnahmen und Artikulationen, die sich der Notenlänge anpassen. Dazu bis zu 40 % Rabatt.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/sonuscore-updates-lux-orchestral-strings-to-v1-2/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "statinger-waveindex-2-1",
+   "category": "updates",
+   "title": "Statinger WAVEINDEX 2.1",
+   "text": "Sample-Verwaltung mit Editor und 16-Pad-Sampler.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/statinger-updates-waveindex-audio-management-creative-editing-sampling-performance-software-to-2-1/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "sinevibes-drift-v4-0",
+   "category": "updates",
+   "title": "Sinevibes Drift v4.0",
+   "text": "Neue Version des kostenlosen Windturbulenz-Effekts.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/sinevibes-releases-drift-v4-0---free-wind-turbulence-simulator-au-vst3-and-aax-70597"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "prodbyadl-clipq-pro-2-1",
+   "category": "updates",
+   "title": "prodbyadl ClipQ Pro 2.1",
+   "text": "Neue Version erschienen.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/prodbyadl-updates-clipq-pro-to-v2-1-70591"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "arturia-mix-vocals",
+   "category": "neuheiten",
+   "title": "Arturia Mix VOCALS",
+   "text": "Komplette Vocal-Chain mit Tuning, Dynamik, Hall und latenzarmem Live-Modus, 99 € bei Thomann.",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/arturia-mix-vocals-recording-plugin/"
+   },
+   "maker": {
+    "name": "Arturia",
+    "url": "https://www.arturia.com/de/products/software-effects/mix-vocals/overview"
+   }
+  },
+  {
+   "id": "u-he-tyrell-pro-public-beta",
+   "category": "neuheiten",
+   "title": "u-he Tyrell Pro (Public Beta)",
+   "text": "Nachfolger des Tyrell N6 mit der Modelling-Technik von Diva und Repro. Die Beta ist gratis, zum Release kostet er 49 €, später 79 €.",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/u-he-tyrell-pro-synthesizer/"
+   },
+   "maker": {
+    "name": "u-he",
+    "url": "https://u-he.com/products/plug-ins/tyrellpro/"
+   }
+  },
+  {
+   "id": "baby-audio-ba-connect-beta",
+   "category": "neuheiten",
+   "title": "Baby Audio BA-Connect (Beta)",
+   "text": "Offene Klangumgebung mit 51 Modulen, vorerst kostenlos.",
+   "source": {
+    "name": "MusicRadar",
+    "url": "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "uvi-toy-suite-2",
+   "category": "neuheiten",
+   "title": "UVI Toy Suite 2",
+   "text": "500 Spielzeuginstrumente, davon 127 neu.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/uvi-releases-toy-suite-2-ultimate-musical-toy-collection/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "ugritone",
+   "category": "neuheiten",
+   "title": "Ugritone",
+   "text": "Vier neue Effekte: Oxidor (Kassettensound), Improvor, Spector 740 und Splendor Seven.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/ugritone-releases-new-effects-oxidor-improvor-spector-740-splendor-seven/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "all-the-machines-un-t-02",
+   "category": "neuheiten",
+   "title": "All The Machines UN/T-02",
+   "text": "Semi-modulare FM-Drummachine für macOS, Windows und iOS.",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/all-the-machines-unt-02-a-semi-modular-fm-drum-machine.html"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "audio-hertz-mo-pre",
+   "category": "neuheiten",
+   "title": "Audio Hertz Mo.pre",
+   "text": "Ladder-Filter mit Verzerrung.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "vantofons-fx",
+   "category": "neuheiten",
+   "title": "Vantofons FX",
+   "text": "Multieffekt auf Basis einer echten Schrägseilbrücke.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/janis-verzemnieks-releases-vantofons-fx---turns-a-real-cable-stayed-bridge-into-an-experimental-multi-effect-plugin-70592"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "ik-multimedia-tonex-tube-screamer-collection",
+   "category": "gitarre",
+   "title": "IK Multimedia TONEX Tube Screamer Collection",
+   "text": "Fünf regelbare Ibanez-Modelle plus 60 feste Captures, bis 31.12. für 99,99 statt 149,99 € (ohne Steuern). Dazu kommen Player 2.4.0, Board-Firmware 1.3.0 und acht Dumble-Modelle, die für Besitzer der Double Special Collection gratis sind.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614"
+   },
+   "maker": {
+    "name": "IK Multimedia",
+    "url": "https://ikmultimedia.com/en-us/products/tonex-tube-screamer"
+   }
+  },
+  {
+   "id": "neural-dsp-mesa-boogie-mark-iic-suite-x",
+   "category": "gitarre",
+   "title": "Neural DSP Mesa Boogie Mark IIC+ Suite X",
+   "text": "Neue Optik, Preset-Explorer, Undo/Redo und Sperre für globale Einstellungen. Für Besitzer gratis, sonst bis 27.12. 30 % Rabatt auf 119 €.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/neural-dsp-releases-mesa-boogie-mark-iic-suite-x-with-refreshed-visuals-and-expanded-global-features/"
+   },
+   "maker": {
+    "name": "Neural DSP",
+    "url": "https://neuraldsp.com/plugins/mesa-boogie-mark-iic-suite"
+   }
+  },
+  {
+   "id": "crazy-tube-circuits-flight-recorder",
+   "category": "gitarre",
+   "title": "Crazy Tube Circuits Flight Recorder",
+   "text": "Analoges Pedal für den Sound von Ritchie Blackmore. Es kombiniert eine Marshall-Major-Simulation mit Treble Booster oder Aiwa-Preamp und kostet 289 €.",
+   "source": {
+    "name": "Bonedo",
+    "url": "https://www.bonedo.de/artikel/crazy-tube-circuits-flight-recorder-dem-blackmore-sound-auf-der-spur/"
+   },
+   "maker": {
+    "name": "Crazy Tube",
+    "url": "https://crazytubecircuits.com/flight-recorder"
+   }
+  },
+  {
+   "id": "tone3000-plugin-v0-0-14-nam",
+   "category": "gitarre",
+   "title": "TONE3000 Plugin v0.0.14 (NAM)",
+   "text": "Gratis-App fürs iPad, Klangsuche per Audiodatei, Signalweg-Splits und etwa halbierte CPU-Last.",
+   "source": {
+    "name": "TONE3000",
+    "url": "https://www.tone3000.com/blog/tone3000-plugin-update-2"
+   }
+  },
+  {
+   "id": "feddsp-loadngo",
+   "category": "gitarre",
+   "title": "fedDSP loadNgo",
+   "text": "Kostenloses Plugin, das zwei Boxen-IRs mischt.",
+   "source": {
+    "name": "Sound on Sound",
+    "url": "https://www.soundonsound.com/news/feddsp-release-loadngo"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "gforce-ob-ez",
+   "category": "deals",
+   "title": "GForce OB-EZ",
+   "text": "Gratis: Oberheim-Synth, bis 12.01.2027.",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/gforce-ob-ez-deal-synthesizer/"
+   },
+   "maker": {
+    "name": "GForce",
+    "url": "https://www.gforcesoftware.com/"
+   }
+  },
+  {
+   "id": "soniccouture-hammersmith-free",
+   "category": "deals",
+   "title": "Soniccouture Hammersmith Free",
+   "text": "Gratis: Steinway Model D für den Kontakt Player, bis 04.01.2027.",
+   "source": {
+    "name": "BPB",
+    "url": "https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/"
+   },
+   "maker": {
+    "name": "Soniccouture",
+    "url": "https://www.soniccouture.com/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "novonotes-snapclip",
+   "category": "deals",
+   "title": "NovoNotes SnapClip",
+   "text": "Gratis: Clipper, für einige Wochen.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-snapclip-visual-clipper-plugin-by-novonotes-limited-time/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "red-sounds-vox-engine-4",
+   "category": "deals",
+   "title": "Red Sounds Vox Engine 4",
+   "text": "Gratis: Kontakt-Library, für einige Wochen.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/vox-engine-4-for-kontakt-by-red-sounds-on-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "nefoxya-resonant-grand",
+   "category": "deals",
+   "title": "Nefoxya Resonant Grand",
+   "text": "Gratis: Physikalisch modellierter Flügel.",
+   "source": {
+    "name": "BPB",
+    "url": "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "loot-audio-plugin-suite",
+   "category": "deals",
+   "title": "Loot Audio Plugin Suite",
+   "text": "Gratis: Vier Plugins für Loops, Drums, Atmos und Sampling.",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/loot-audio-releases-free-plugin-suite---loot-loops-loot-drums-loot-atmos-and-loot-sampler-70577"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "cubasis-3-9",
+   "category": "deals",
+   "title": "Cubasis 3.9",
+   "text": "",
+   "price": "50 %, bis 05.01.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/steinberg-releases-cubasis-3-9-with-new-instruments-and-production-bundle/"
+   },
+   "maker": {
+    "name": "Cubasis",
+    "url": "https://www.steinberg.net/"
+   }
+  },
+  {
+   "id": "gforce-oberheim-bundle",
+   "category": "deals",
+   "title": "GForce Oberheim Bundle",
+   "text": "",
+   "price": "289 statt 444 €, bis 12.01.",
+   "source": {
+    "name": "Gearnews.de",
+    "url": "https://www.gearnews.de/gforce-ob-ez-deal-synthesizer/"
+   },
+   "maker": {
+    "name": "GForce",
+    "url": "https://www.gforcesoftware.com/"
+   }
+  },
+  {
+   "id": "ssl-smash-thrash-bundle",
+   "category": "deals",
+   "title": "SSL Smash & Thrash Bundle",
+   "text": "",
+   "price": "44 statt 195 €, bis Jahresende.",
+   "source": {
+    "name": "Gearnews.de",
+    "url": "https://www.gearnews.de/ssl-eventide-sonnox-software-deals/"
+   },
+   "maker": {
+    "name": "SSL",
+    "url": "https://www.solidstatelogic.com/"
+   }
+  },
+  {
+   "id": "ssl-drumstrip-harrison-drum-flow",
+   "category": "deals",
+   "title": "SSL Drumstrip & Harrison Drum Flow",
+   "text": "",
+   "price": "29,90 statt 149 €.",
+   "source": {
+    "name": "Gearnews.de",
+    "url": "https://www.gearnews.de/ssl-eventide-sonnox-software-deals/"
+   },
+   "maker": {
+    "name": "SSL",
+    "url": "https://www.solidstatelogic.com/"
+   }
+  },
+  {
+   "id": "eventide-blackhole",
+   "category": "deals",
+   "title": "Eventide Blackhole",
+   "text": "",
+   "price": "39 €.",
+   "source": {
+    "name": "Gearnews.de",
+    "url": "https://www.gearnews.de/ssl-eventide-sonnox-software-deals/"
+   }
+  },
+  {
+   "id": "ua-empirical-labs-distressor",
+   "category": "deals",
+   "title": "UA Empirical Labs Distressor",
+   "text": "",
+   "price": "39 USD (80 %).",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "realsamples-cembalo-und-piano-bundle",
+   "category": "deals",
+   "title": "Realsamples Cembalo- und Piano-Bundle",
+   "text": "",
+   "price": "179,95 USD (94 %), bis 04.01.",
+   "source": {
+    "name": "Audio Plugin Deals",
+    "url": "https://audioplugin.deals/product/realsamples-full-harpsichords-and-pianos-bundle/"
+   }
+  },
+  {
+   "id": "unearthed-sampling-komplettkatalog",
+   "category": "deals",
+   "title": "unEarthed Sampling Komplettkatalog",
+   "text": "",
+   "price": "49 statt 120 USD, bis 04.01.",
+   "source": {
+    "name": "Audio Plugin Deals",
+    "url": "https://audioplugin.deals/product/unearthed-sampling-complete-catalogue/"
+   }
+  },
+  {
+   "id": "reveal-sound-spire",
+   "category": "deals",
+   "title": "Reveal Sound Spire",
+   "text": "",
+   "price": "76 statt 189 USD, bis 01.01.",
+   "source": {
+    "name": "Plugin Boutique",
+    "url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/3187-Spire"
+   }
+  },
+  {
+   "id": "eastwest-iconic",
+   "category": "deals",
+   "title": "EastWest ICONIC",
+   "text": "",
+   "price": "59 USD (80 %), noch wenige Tage.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/iconic-virtual-instrument-by-eastwest-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "dawesome-love-2",
+   "category": "deals",
+   "title": "Dawesome LOVE 2",
+   "text": "",
+   "price": "42 USD.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/dawesome-love-2-granular-multi-effect-plugin-on-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "tone-foundry-drivedat",
+   "category": "deals",
+   "title": "Tone Foundry driveDAT",
+   "text": "",
+   "price": "19 statt 49 USD, noch wenige Tage.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/the-tone-foundry-mass-drivedat-effect-plugins-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "staccato-pro-ki-midi",
+   "category": "deals",
+   "title": "Staccato Pro (KI-MIDI)",
+   "text": "",
+   "price": "89,99 statt 299,99 USD, noch wenige Tage.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "sample-logic-waterharp-xpressions",
+   "category": "deals",
+   "title": "Sample Logic Waterharp Xpressions",
+   "text": "",
+   "price": "29 statt 129 USD.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/waterharp-xpressions-for-kontakt-by-sample-logic-on-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "impact-soundworks-u-a-shreddage-3",
+   "category": "deals",
+   "title": "Impact Soundworks, u. a. Shreddage 3",
+   "text": "",
+   "price": "Bis 65 %, noch einige Wochen.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/impact-soundworks-end-of-year-sale-sample-libraries-plugins/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "boom-library",
+   "category": "deals",
+   "title": "BOOM Library",
+   "text": "",
+   "price": "Bis 30 % + 25-USD-Gutschein, bis 10.01.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/merry-x-mas-from-boom-library-free-25-usd-e-voucher/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "polyverse",
+   "category": "deals",
+   "title": "Polyverse",
+   "text": "",
+   "price": "Bis 40 %, noch einige Wochen.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/polyverse-music-plugins-bundles-sale/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "musicdevelopments",
+   "category": "deals",
+   "title": "MusicDevelopments",
+   "text": "",
+   "price": "40 %.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/musicdevelopments-holiday-sale-software-rapidcomposer/"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "endet-am-17-12-bei-plugin-boutique",
+   "category": "deals",
+   "title": "Endet am 17.12. bei Plugin Boutique",
+   "text": "Sonnox Oxford Inflator 39 USD (bei Thomann 35 €), Inflator & Limiter 64 USD, Korg M1 49,99 USD, Scaler 3 79 USD.",
+   "source": {
+    "name": "Plugin Boutique",
+    "url": "https://www.pluginboutique.com/deals"
+   }
+  }
+ ]
+}
