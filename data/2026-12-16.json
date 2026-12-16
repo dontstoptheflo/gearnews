@@ -204,6 +204,18 @@
    "unchecked": true
   },
   {
+   "id": "barkhausen-labs-sechs-plugins",
+   "category": "neuheiten",
+   "title": "Barkhausen Labs startet mit sechs Plugins",
+   "text": "Der neue Hersteller Barkhausen Labs stellt sechs Plugins vor, die jeweils auf einem bestimmten Hardware-Bauteil basieren. Zum Start gibt es das Bundle vergünstigt.",
+   "price": "Bundle 79 statt 99 USD, bis 01.02.2027",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/barkhausen-labs-launches-with-six-plug-ins-70608"
+   },
+   "unchecked": true
+  },
+  {
    "id": "ik-multimedia-tonex-tube-screamer-collection",
    "category": "gitarre",
    "title": "IK Multimedia TONEX Tube Screamer Collection",
