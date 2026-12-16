@@ -584,6 +584,300 @@
     "name": "Plugin Boutique",
     "url": "https://www.pluginboutique.com/deals"
    }
+  },
+  {
+   "id": "native-instruments-traktor-pro-4-6",
+   "category": "updates",
+   "title": "Native Instruments Traktor Pro 4.6",
+   "text": "Das DJ-Programm unterstützt nun nativ Numark Mixtrack Go, Numark Party Mix III und den CDJ-3000X. Freeze Mode, Slicer und Stems laufen stabiler, die BPM-Erkennung ist genauer, und die Displays von D2, S5 und S8 reagieren flüssiger.",
+   "source": {
+    "name": "Bonedo",
+    "url": "https://www.bonedo.de/artikel/traktor-pro-4-6-mehr-controller-support-und-bessere-performance/"
+   },
+   "maker": {
+    "name": "Native Instruments",
+    "url": "https://www.native-instruments.com/"
+   }
+  },
+  {
+   "id": "icegear-mochizuki-2-0",
+   "category": "updates",
+   "title": "iceGear Mochizuki 2.0",
+   "text": "Der Multi-Engine-Synth für iOS und macOS (Standalone/AUv3) hat jetzt sechs statt vier Oszillatoren sowie neue Wavetable- und Rompler-Engines. Dazu kommen ein erweiterter Arpeggiator und Unison für AM-Oszillatoren.",
+   "price": "App gratis, Core-Freischaltung ca. 20 USD/22 €; Update für Käufer kostenlos",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/icegear-mochizuki-a-four-oscillator-multi-engine-synthesizer-for-ios-and-macos.html"
+   },
+   "maker": {
+    "name": "iceGear",
+    "url": "https://icegear.net/products/mochizuki/"
+   }
+  },
+  {
+   "id": "slate-digital-sirocco-rack",
+   "category": "neuheiten",
+   "title": "Slate Digital Sirocco Rack",
+   "text": "Modulares Multi-Effekt-Plugin mit 15 Modulen, darunter ein Rotary-Speaker. Effekte lassen sich seriell oder in zwei parallelen Ketten betreiben, mit MIDI Learn und Pedal-artiger Bedienung.",
+   "price": "Einführungspreis 24,50 statt 49 USD bis 29.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/slate-digital-sirocco-rack-modular-creative-effects-plugin/"
+   },
+   "maker": {
+    "name": "Slate Digital",
+    "url": "https://slatedigital.com/sirocco-rack/"
+   }
+  },
+  {
+   "id": "rast-sound-rare-instruments",
+   "category": "neuheiten",
+   "title": "Rast Sound Rare Instruments",
+   "text": "Eigenständiges Plugin (VST3/AU/AAX) mit 50 Weltmusik-Instrumenten in einer Zwei-Layer-Engine. Besitzer der bisherigen Kontakt-Version erhalten ein günstiges Upgrade.",
+   "price": "Einführungspreis 99 statt 149 € bis 31.12.; Upgrade 49 €",
+   "source": {
+    "name": "KVR",
+    "url": "https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000"
+   },
+   "maker": {
+    "name": "Rast Sound",
+    "url": "https://rastsound.com/"
+   }
+  },
+  {
+   "id": "remi-blaze-tunix",
+   "category": "neuheiten",
+   "title": "Remi Blaze Tunix",
+   "text": "Echtzeit-Tonhöhenkorrektur für Vocals von transparent bis robotisch, steuerbar über Skala oder MIDI, mit Formanterhalt. Dazu kommen bis zu drei skalentreue Harmoniestimmen und ein Doubler; auch als CLAP verfügbar.",
+   "price": "29 USD, mit Rekkerd-Gutschein 23,20 USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/remi-blaze-releases-tunix-pitch-correction-and-harmonize-plugin/"
+   },
+   "maker": {
+    "name": "Remi Blaze",
+    "url": "https://remiblaze.gumroad.com/l/tunix"
+   }
+  },
+  {
+   "id": "analogx-ax-h2",
+   "category": "neuheiten",
+   "title": "AnalogX AX-H2",
+   "text": "Programm-EQ im Stil passiver Vintage-Geräte, der die Röhrenstufe per neuronalem Modell nachbildet. Optional lässt sich die Berechnung auf die GPU auslagern; eine 14-tägige Testversion ist verfügbar.",
+   "price": "Einführungspreis 34,99 statt 49,99 GBP (Code GENESIS30) bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/analogx-introduces-ax-h2-vintage-program-eq-with-fully-parametric-neural-modeling/"
+   },
+   "maker": {
+    "name": "AnalogX",
+    "url": "https://analogx.co.uk/ax-h2-program-equaliser"
+   }
+  },
+  {
+   "id": "wavea-droid",
+   "category": "neuheiten",
+   "title": "Wavea Droid",
+   "text": "Groove-Instrument für glitchige IDM-Beats mit analog modelliertem Drum-Generator, Glitch-Sequencer mit acht Spuren und FM-Synth. Einzelausgänge pro Stimme und MIDI-Out sind an Bord.",
+   "price": "Einführungspreis 39,99 statt 59,99 USD bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/wavea-releases-droid-glitchy-idm-groove-creator-vst3-au/"
+   },
+   "maker": {
+    "name": "Wavea",
+    "url": "https://www.wavea.co/explore/droid/"
+   }
+  },
+  {
+   "id": "thephonoloop-fades-no-01",
+   "category": "neuheiten",
+   "title": "Thephonoloop fades no. 01",
+   "text": "Erstes Instrument einer neuen Sample-Reihe mit drei Layern, Micro-Looping, Sample-Scanning und Varispeed bis hin zum Rückwärtslauf. Enthalten sind rund 1.500 Samples und 243 Presets.",
+   "price": "Einführungspreis 64 statt 80 € (zzgl. MwSt.) bis 15.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/thephonoloop-releases-fades-no-01-virtual-instrument-vst3-au/"
+   },
+   "maker": {
+    "name": "Thephonoloop",
+    "url": "https://thephonoloop.com/products/fades-no-01"
+   }
+  },
+  {
+   "id": "basic-wavez-snarey-poppins",
+   "category": "neuheiten",
+   "title": "Basic Wavez Snarey Poppins",
+   "text": "Snare-Synthesizer mit sechs Klangquellen-Layern, der auch eigene Snare-One-Shots resynthetisiert. Kurven für Pitch und Lautstärke werden direkt über die Wellenform gezeichnet.",
+   "price": "Einführungspreis 45 statt 74 USD bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/basic-wavez-snarey-poppins-multi-layer-snare-drum-synthesizer-resynthesizer/"
+   }
+  },
+  {
+   "id": "native-instruments-scene-saguaro",
+   "category": "neuheiten",
+   "title": "Native Instruments Scene: Saguaro",
+   "text": "Neues Kino-Instrument der Scene-Reihe für Wüsten- und Science-Fantasy-Soundtracks. Es läuft im kostenlosen Kontakt Player.",
+   "price": "29 USD / 29 €",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/native-instruments-releases-scene-saguaro-cinematic-instrument/"
+   },
+   "maker": {
+    "name": "Native Instruments",
+    "url": "https://www.native-instruments.com/"
+   }
+  },
+  {
+   "id": "ritmica-reinstep",
+   "category": "neuheiten",
+   "title": "Rítmica ReinStep",
+   "text": "Max-for-Live-Stepmodulator für Ableton Live mit drei Spuren, Zufallsvariationen, Glitch-Funktionen und bis zu 32 Zielparametern. Zum Start gibt es den Kelp-Drum-Synth gratis.",
+   "price": "Einführungspreis 19 statt 24 USD bis 09.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/ritmica-releases-reinstep-3-lane-step-modulator-for-ableton-live/"
+   },
+   "maker": {
+    "name": "Rítmica",
+    "url": "https://www.ritmica.co/en/"
+   }
+  },
+  {
+   "id": "engine-audio-arabic-percussion-alwan",
+   "category": "neuheiten",
+   "title": "Engine Audio Arabic Percussion Alwan",
+   "text": "Library von Bassam Ayoub mit sieben neu aufgenommenen arabischen Perkussionsinstrumenten und über 170 MIDI-Grooves für den kostenlosen Engine Player.",
+   "price": "129 €/USD; Crossgrade 99 €/USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/engine-audio-launches-arabic-percussion-alwan-by-bassam-ayoub/"
+   },
+   "maker": {
+    "name": "Best Service",
+    "url": "https://www.bestservice.com/en/arabic_percussion_alwan.html"
+   }
+  },
+  {
+   "id": "fender-thomann-stratocaster-prozess",
+   "category": "gitarre",
+   "title": "Fender gegen Thomann: erster Gerichtstermin",
+   "text": "Das Landgericht Düsseldorf hält die Strat-Korpusform vorläufig für schutzfähig, zweifelt aber an Fenders Rechteinhaberschaft und an Schadenersatzansprüchen nach jahrzehntelanger Duldung. Das Verfahren wird im März 2027 fortgesetzt.",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/thomann-sues-fender-guitar/"
+   },
+   "maker": {
+    "name": "Fender",
+    "url": "https://www.fender.com/"
+   }
+  },
+  {
+   "id": "image-line-fl-studio-end-of-year-sale",
+   "category": "deals",
+   "title": "Image-Line FL Studio End of Year Sale",
+   "text": "Producer Edition, Signature Bundle und All Plugins Edition sind bis zu 50 % reduziert, auch als Upgrade. Das Everything Bundle mit allen FLEX-Packs gibt es 70 % günstiger.",
+   "price": "bis 70 % Rabatt, bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/image-line-end-of-year-sale-fl-studio-daw/"
+   },
+   "maker": {
+    "name": "Image-Line",
+    "url": "https://www.image-line.com/"
+   }
+  },
+  {
+   "id": "tracktion-biotek-3-bundle",
+   "category": "deals",
+   "title": "Tracktion BioTek 3 + Expansions",
+   "text": "Der Synth BioTek 3 mit vier Erweiterungen ist bei Plugin Boutique stark reduziert.",
+   "price": "59 statt 299 USD (−80 %) bis 25.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/tracktion-biotek-3-expansions-bundle-sale/"
+   },
+   "maker": {
+    "name": "Tracktion",
+    "url": "https://www.tracktion.com/"
+   }
+  },
+  {
+   "id": "hornet-christmas-sale",
+   "category": "deals",
+   "title": "HoRNet Christmas Sale",
+   "text": "Einzelne HoRNet-Plugins kosten mit dem Code XMAS2680 bis zu 80 % weniger, mindestens 2,75 € pro Plugin. HarmoniQ gibt es separat mit eigenem Code für 11,90 statt 34,99 €.",
+   "price": "bis 80 % Rabatt bis 25.12.2026, 23:59 MEZ",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/hornet-plugins-launches-christmas-sale-on-plugins/"
+   },
+   "maker": {
+    "name": "HoRNet",
+    "url": "https://www.hornetplugins.com/plugins/"
+   }
+  },
+  {
+   "id": "karanyi-sounds-holiday-sale",
+   "category": "deals",
+   "title": "Karanyi Sounds Holiday Sale",
+   "text": "Ausgewählte Instrumente und Effekt-Plugins sind reduziert; bis Heiligabend wird täglich ein weiteres Plugin enthüllt.",
+   "price": "bis 75 % Rabatt bis 04.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/karanyi-sounds-holiday-sale-save-on-instruments-effect-plugins/"
+   },
+   "maker": {
+    "name": "Karanyi Sounds",
+    "url": "https://karanyisounds.com/"
+   }
+  },
+  {
+   "id": "aas-funky-cat-flash-sale",
+   "category": "deals",
+   "title": "AAS Funky Cat für Strum GS-2",
+   "text": "Flash Sale auf das Funk-Soundpack für Strum GS-2 und den AAS Player.",
+   "price": "9 statt 39 USD (−75 %) bis 21.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/flash-sale-save-75-on-funky-cat-for-strum-gs-2-aas-player/"
+   },
+   "maker": {
+    "name": "Applied Acoustics Systems",
+    "url": "https://www.applied-acoustics.com/"
+   }
+  },
+  {
+   "id": "pulsar-audio-vm-comp",
+   "category": "deals",
+   "title": "Pulsar Audio VM-Comp",
+   "text": "Der Kompressor von Pulsar Audio ist deutlich reduziert.",
+   "price": "−53 % bis 08.01.2027",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/ssl-smash-trash-bundle-plugin-deals/"
+   },
+   "maker": {
+    "name": "Pulsar Audio",
+    "url": "https://pulsar.audio/vm-comp/"
+   }
+  },
+  {
+   "id": "roland-cloud-d-50",
+   "category": "deals",
+   "title": "Roland Cloud D-50",
+   "text": "Die Software-Version des D-50-Klassikers ist bei Plugin Boutique reduziert.",
+   "price": "−64 % bis 21.12.2026",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/ssl-smash-trash-bundle-plugin-deals/"
+   },
+   "maker": {
+    "name": "Roland",
+    "url": "https://www.roland.com/"
+   }
   }
  ]
 }
