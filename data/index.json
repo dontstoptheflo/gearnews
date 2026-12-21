@@ -1,5 +1,190 @@
 [
  {
+  "date": "2026-12-21",
+  "items": [
+   {
+    "id": "kv331-synthmaster-3-5",
+    "title": "KV331 Audio SynthMaster 3.5"
+   },
+   {
+    "id": "dropshot-audio-smackbox-2-0",
+    "title": "Dropshot Audio Smackbox 2.0"
+   },
+   {
+    "id": "keysolutions-traveler-1-3-keyview",
+    "title": "KeySolutions Sounds Traveler 1.3 und KeyView"
+   },
+   {
+    "id": "sound-overflow-dron-2",
+    "title": "Sound Overflow DRON 2"
+   },
+   {
+    "id": "algoriffix-transkr-4-3",
+    "title": "Algoriffix Transkr 4.3"
+   },
+   {
+    "id": "novonotes-snapclip-update",
+    "title": "NovoNotes SnapClip (Update)"
+   },
+   {
+    "id": "soniclab-starwaves-3",
+    "title": "sonicLAB StarWaves 3"
+   },
+   {
+    "id": "unfiltered-audio-haze-ios",
+    "title": "Unfiltered Audio Haze für iOS"
+   },
+   {
+    "id": "klevgrand-oneshot2-ipados",
+    "title": "Klevgrand OneShot2 für iPadOS"
+   },
+   {
+    "id": "aom-plugins-1-18-11",
+    "title": "A.O.M. Plugins 1.18.11"
+   },
+   {
+    "id": "qtractor-1-7-1-vee-one-1-5-3",
+    "title": "Qtractor 1.7.1 und Vee One Suite 1.5.3"
+   },
+   {
+    "id": "hornet-natural-piano",
+    "title": "HoRNet Natural Piano"
+   },
+   {
+    "id": "current-state-audio-csa-424",
+    "title": "Current State Audio CSA-424"
+   },
+   {
+    "id": "modbap-tape-theory",
+    "title": "Modbap Tape Theory"
+   },
+   {
+    "id": "dyvision-video-tape-emulator-2",
+    "title": "DyVision Works Video Tape Emulator 2"
+   },
+   {
+    "id": "salone-beats-slb-key-pro",
+    "title": "Salone Beats SLB Key Pro"
+   },
+   {
+    "id": "temufra-colours",
+    "title": "TeMuFra Colours"
+   },
+   {
+    "id": "numerical-audio-dawless",
+    "title": "Numerical Audio DAWless"
+   },
+   {
+    "id": "studiomood-volumekeys",
+    "title": "Studiomood VolumeKeys"
+   },
+   {
+    "id": "sonora-cinematic-the-bass",
+    "title": "Sonora Cinematic The Bass (Soundbox)"
+   },
+   {
+    "id": "darkglass-anagram-firmware-1-21",
+    "title": "Darkglass Anagram Firmware 1.21"
+   },
+   {
+    "id": "reverb-bestseller-2026-echoflanger",
+    "title": "Reverb-Bestseller 2026: EHX Echoflanger vorn"
+   },
+   {
+    "id": "kemper-profiler-player-deal",
+    "title": "Kemper Profiler Player und Valeton GP-5 reduziert"
+   },
+   {
+    "id": "rast-sound-mad-filter-2-gratis",
+    "title": "Rast Sound Mad Filter 2 (gratis)"
+   },
+   {
+    "id": "mercurial-tones-blink-gratis",
+    "title": "Mercurial Tones Blink (gratis)"
+   },
+   {
+    "id": "mastering-the-mix-bassroom-gratis",
+    "title": "Mastering The Mix BASSROOM (gratis)"
+   },
+   {
+    "id": "ik-multimedia-lo-fi-punch-gratis",
+    "title": "IK Multimedia LO-FI Punch (gratis)"
+   },
+   {
+    "id": "noiz-audio-micrograph-gratis",
+    "title": "Noiz Audio Micrograph (gratis)"
+   },
+   {
+    "id": "digital-digger-gratis",
+    "title": "Digital Digger (gratis)"
+   },
+   {
+    "id": "modultone-ms-widener-2-gratis",
+    "title": "ModulTone MS Widener 2.0 (gratis)"
+   },
+   {
+    "id": "adhd-audio-tools-vorlan-gratis",
+    "title": "ADHD Audio Tools VORLAN (gratis)"
+   },
+   {
+    "id": "freeware-sonntag-bx-console-n-gateverb-bd-808",
+    "title": "bx_console N, SSL GateVerb und BD-808 Pro (gratis)"
+   },
+   {
+    "id": "spitfire-audio-winter-sale",
+    "title": "Spitfire Audio Winter Sale"
+   },
+   {
+    "id": "d16-group-winter-sale",
+    "title": "D16 Group Winter Sale"
+   },
+   {
+    "id": "cableguys-winter-sale",
+    "title": "Cableguys Winter Sale"
+   },
+   {
+    "id": "slate-digital-virtu-desktop-sale",
+    "title": "Slate Digital Virtu (Desktop) für 49,50 USD"
+   },
+   {
+    "id": "ujam-virtual-guitarist-bundle-sale",
+    "title": "UJAM Virtual Guitarist Bundle für 69 USD"
+   },
+   {
+    "id": "bleass-granulizer-arpeggiator-sale",
+    "title": "BLEASS Granulizer und Arpeggiator für je 29 USD"
+   },
+   {
+    "id": "sample-logic-xosphere-2-sale",
+    "title": "Sample Logic XOSPHERE 2 für 49,99 USD"
+   },
+   {
+    "id": "red-sounds-45-in-1-mega-bundle",
+    "title": "Red Sounds 45-in-1 Xmas Mega Bundle 2026"
+   },
+   {
+    "id": "sugar-bytes-sale-plugin-boutique",
+    "title": "Sugar Bytes Sale"
+   },
+   {
+    "id": "psp-audioware-sale-plugin-boutique",
+    "title": "PSP Audioware Sale"
+   },
+   {
+    "id": "glitchmachines-sale-plugin-boutique",
+    "title": "Glitchmachines Sound-Libraries"
+   },
+   {
+    "id": "softube-tape-sale",
+    "title": "Softube Tape für 24 USD"
+   },
+   {
+    "id": "fender-studio-pro-perpetual-sale",
+    "title": "Fender Studio Pro (Perpetual) reduziert"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "items": [
    {
