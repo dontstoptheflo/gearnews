@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "sinevibes-rerun-3",
+   "category": "updates",
+   "title": "Sinevibes Rerun 3",
+   "text": "Sinevibes hat seinen sich selbst randomisierenden Repeater komplett neu geschrieben, ohne DSP-Code der Vorversion. Bis zu sieben Parameter wie Wahrscheinlichkeit, Slice-Länge, Richtung, Pitch und Panorama werden laufend zufällig variiert, die Hüllkurven sind weicher und klickfrei (AU/VST3/AAX, macOS, Windows, Linux).",
+   "price": "29 USD; gratis für Besitzer der Vorversion; auch im Buffer Collection Bundle (69 USD)",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/sinevibes-releases-rerun-v3-self-randomizing-repeater-effect-plugin/"
+   },
+   "maker": {
+    "name": "Sinevibes",
+    "url": "https://www.sinevibes.com/rerun/"
+   }
+  },
+  {
+   "id": "audiofile-engineering-soundedit-1-5",
+   "category": "updates",
+   "title": "Audiofile Engineering SoundEdit 1.5.0 mit AUv3-Plugin",
+   "text": "Der Audio-Editor und Sampler für Mac, iPhone und iPad bringt jetzt ein AUv3-Plugin mit, das Sounds in Logic Pro, GarageBand und anderen AU-Hosts tempo-synchron abspielt und Spuren aufnehmen kann. Neu sind außerdem eine Rauschentfernung, wählbare Zeiteinheiten bis SMPTE und Lautheits-Normalisierung mit True-Peak-Grenze.",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/audiofile-engineering-launches-soundedit-1-5-0-including-auv3-plugin/"
+   },
+   "maker": {
+    "name": "Audiofile Engineering",
+    "url": "https://audiofile.engineering/soundedit/"
+   }
+  },
+  {
+   "id": "cableguys-pdc-autofix",
+   "category": "updates",
+   "title": "Cableguys PDC AutoFix für Ableton Live",
+   "text": "Das kostenlose Max-for-Live-Gerät behebt per Klick Timing-Probleme der Latenzkompensation in Live mit Cableguys-Plugins wie ShaperBox 3, HalfTime, TimeStop und FilterShaper XL (ab Live 11 mit Max for Live). Parallel läuft der Winter Sale, u. a. ShaperBox 3 Bundle für 89 USD und Cableguys Bundle für 149 USD.",
+   "price": "PDC AutoFix gratis; Winter Sale bis 11.01.2027",
+   "source": {
+    "name": "KVR Audio",
+    "url": "https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763"
+   },
+   "maker": {
+    "name": "Cableguys",
+    "url": "https://www.cableguys.com/pdcautofix"
+   }
+  },
+  {
+   "id": "ism-bazzism-2-5-6",
+   "category": "updates",
+   "title": "Intelligent Sounds & Music BazzISM 2.5.6",
+   "text": "Das Bass-Synth-Plugin erhält Detailverbesserungen an den Hüllkurven-Punkten und Bugfixes; das Demo-Rauschen ist leiser. Es ist die letzte Version mit 32-Bit-Unterstützung.",
+   "price": "30 EUR",
+   "source": {
+    "name": "KVR Audio",
+    "url": "https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773"
+   },
+   "maker": {
+    "name": "Intelligent Sounds & Music",
+    "url": "http://www.ismism.de/"
+   }
+  },
+  {
+   "id": "studiologic-supersledge",
+   "category": "neuheiten",
+   "title": "Studiologic SuperSledge",
+   "text": "Der gelbe Sledge-Synthesizer lebt als Software weiter: SuperSledge gibt es als VST3/AU-Plugin für macOS, Windows und Linux sowie im Numa-Player-Ökosystem und auf iOS. Damit wird der Klang des Hardware-Synths auch ohne das Gerät nutzbar.",
+   "price": "Einführungspreis 59 statt 99 EUR (Enddatum nicht genannt); iOS 29,99 EUR als In-App-Kauf",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html"
+   },
+   "maker": {
+    "name": "Studiologic",
+    "url": "https://www.studiologic-music.com/products/supersledge/#plugin"
+   }
+  },
+  {
+   "id": "panorama-labs-panomatrix",
+   "category": "neuheiten",
+   "title": "Panorama Labs Panomatrix",
+   "text": "Das Mastering-Plugin bearbeitet Mitte/Seite sowie Transienten und Sustain getrennt mit Dynamik und Sättigung in fünf unabhängigen Bändern. Es ist das zweite Produkt des Herstellers (VST3/AU/AAX).",
+   "price": "Einführungspreis 79 USD bis 10.01.2027, danach 119 USD",
+   "source": {
+    "name": "Sound On Sound",
+    "url": "https://www.soundonsound.com/news/panorama-labs-release-panomatrix"
+   },
+   "maker": {
+    "name": "Panorama Labs",
+    "url": "https://panoramalabs.com.au/panomatrix/"
+   }
+  },
+  {
+   "id": "catsiesta-purlebb",
+   "category": "neuheiten",
+   "title": "CatSiesta PurlEbb",
+   "text": "Der Reverse-Pitch-Shifter für macOS orientiert sich am Reverse-Shift-Algorithmus des Eventide H3000 und bietet zwei Stimmen mit eigenem Feedback, Tempo-Sync, Sustain-Loop, Ducking und ein LFO-System. Über PurlScribe lassen sich H3000-Presets per MIDI übertragen (VST3/AU/AAX, Apple Silicon).",
+   "price": "24 statt 39 USD bis 20.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/catsiesta-releases-purlebb-reverse-pitch-shifter-effect-plugin-for-mac/"
+   },
+   "maker": {
+    "name": "CatSiesta",
+    "url": "https://catsiesta.com/purlebb/"
+   }
+  },
+  {
+   "id": "erb-n-dub-drum-matrix",
+   "category": "neuheiten",
+   "title": "ERB N DUB Drum Matrix",
+   "text": "Drum-Sampler, Break-Slicer und Pattern-Sequencer in einem: 1.722 Samples, 387 Breaks mit passenden Slice-Presets, 48 Pads, MIDI-Export, Mixer und acht Effekte (VST3/AU, Windows/macOS).",
+   "price": "Einführungspreis 49,99 statt 79,99 GBP (zeitlich begrenzt)",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/erb-n-dub-releases-drum-matrix-drum-sampler-break-slicer-sequencer/"
+   },
+   "maker": {
+    "name": "ERB N DUB",
+    "url": "https://erbndub.com/plugins/drum-matrix/"
+   }
+  },
+  {
+   "id": "expressive-e-zebra-3-expressive-suite",
+   "category": "neuheiten",
+   "title": "Expressive E Zebra 3 Expressive Suite",
+   "text": "300 MPE-Presets für u-he Zebra 3 in drei Bänken (Aeon, Oblivion, Ascend), abgestimmt auf das Osmose, aber auch mit Push 3, Seaboard oder LinnStrument nutzbar. Es gibt die Presets einzeln für Zebra-3-Besitzer oder im Bundle mit dem Synth.",
+   "price": "30 % Einführungsrabatt bis 03.01.2027",
+   "source": {
+    "name": "Amazona",
+    "url": "https://www.amazona.de/expressive-e-zebra-3-expressive-suite-300/"
+   },
+   "maker": {
+    "name": "Expressive E",
+    "url": "https://www.expressivee.com/222-zebra-3-expressive-suite"
+   }
+  },
+  {
+   "id": "riffle-browser-studio",
+   "category": "neuheiten",
+   "title": "riffle – Musikstudio im Browser",
+   "text": "riffle ist eine browserbasierte Produktionsumgebung, in der man Loop-Varianten nebeneinander vergleicht und zu einem Arrangement ausbaut; Sampler, Instrumente, Stem-Trennung, Audio-zu-MIDI und Echtzeit-Zusammenarbeit sind an Bord. Während der öffentlichen Beta ist es kostenlos.",
+   "price": "gratis während der Beta",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/"
+   },
+   "maker": {
+    "name": "riffle",
+    "url": "https://riffle.studio/"
+   }
+  },
+  {
+   "id": "ik-tonex-parametric-tone-partner-collections",
+   "category": "gitarre",
+   "title": "IK Multimedia: neue Parametric-TONEX-Collections",
+   "text": "IK hat neun kommerzielle Collections mit Parametric Tone Models von Tone Partnern wie Amalgam Audio, Boutique Tones, Custom Guitar Tones, Jason Sadites und Tone Junkie veröffentlicht. Bei diesen Captures lassen sich die Regler des Originalgeräts in Echtzeit verändern.",
+   "price": "Preise auf ToneNET",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/parametric-christmas-ik-multimedia-launches-9-parametric-tonex-tone-partner-collections/"
+   },
+   "maker": {
+    "name": "IK Multimedia",
+    "url": "https://ikmultimedia.com/products/tonex-parametric"
+   }
+  },
+  {
+   "id": "ernie-ball-darkray-brand-untersuchung",
+   "category": "gitarre",
+   "title": "Ernie Ball: Ergebnis zum brennenden DarkRay-Bass",
+   "text": "Nach dem Brand eines DarkRay-Basses vermutet Ernie Ball als Ursache eine tiefentladene und überhitzte 9-V-Lithium-Batterie, die Elektronik blieb unbeschädigt. Der Hersteller kennt bei über 1.500 ausgelieferten DarkRays keinen weiteren Fall und rät, den Bass bei Nichtgebrauch auszustecken und nur hochwertige bzw. zertifizierte Akkus zu nutzen.",
+   "source": {
+    "name": "Guitar World",
+    "url": "https://www.guitarworld.com/gear/bass-guitars/ernie-ball-findings-darkray-bass-fire"
+   },
+   "maker": {
+    "name": "Ernie Ball Music Man",
+    "url": "https://music-man.com/faq"
+   }
+  },
+  {
+   "id": "seamoon-fx-gruv-machine",
+   "category": "gitarre",
+   "title": "Seamoon FX Gruv Machine",
+   "text": "Kompakter 50-Watt-Bass-Head (4 Ohm) mit Röhrenvorstufe, Dreiband-EQ, schaltbarem Kompressor, Bluetooth-Zuspielung, XLR-DI- und Kopfhörerausgang. Bisher nur in den USA erhältlich.",
+   "price": "199 USD",
+   "source": {
+    "name": "Bonedo",
+    "url": "https://www.bonedo.de/artikel/seamoon-fx-gruv-machine-kompakter-bassamp-mit-roehrenvorstufe-und-bluetooth/"
+   },
+   "maker": {
+    "name": "Seamoon FX",
+    "url": "https://www.seamoonfx.com"
+   }
+  },
+  {
+   "id": "ola-englund-kuksprut-pung-svett",
+   "category": "gitarre",
+   "title": "Ola Englund KUKSPRUT und PUNG-SVETT (gratis)",
+   "text": "Ola Englund bietet zwei kostenlose Amp-Plugins an, eines für Gitarre und eines für Bass, die seine eigenen Amp-Sounds nachbilden sollen. Laut Gearnews entstanden sie in rund zwei Stunden mithilfe von ChatGPT.",
+   "price": "gratis",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/guitar-journal-dookie-4x12-cab-more/"
+   },
+   "maker": {
+    "name": "Ola Englund",
+    "url": "https://olaenglundshop.com/pages/digital-products"
+   }
+  },
+  {
+   "id": "manifest-audio-filtra",
+   "category": "deals",
+   "title": "Manifest Audio Filtra (gratis)",
+   "text": "Filtra ist ein spielbarer Filter mit Comb-, Filter- und Vowel-Modus, zehn Filtertypen, 75 Skalen und Scala-Support; per MIDI lassen sich z. B. Drums tonal spielen (VST3/CLAP/AU, macOS, Windows, Linux). Gleichzeitig wurden die Sonification Tools (Data Path, Data Synth, Data FX) auf v1.2.1 und Combinator auf 1.3 aktualisiert.",
+   "price": "gratis",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/"
+   },
+   "maker": {
+    "name": "Manifest Audio",
+    "url": "https://manifest.audio/filtra"
+   }
+  },
+  {
+   "id": "full-bucket-subverb",
+   "category": "deals",
+   "title": "Full Bucket Music Subverb (gratis)",
+   "text": "Ein bewusst rauer Lo-Fi-Hall mit fünf Parametern und sehr geringer CPU-Last, mono und stereo, für Windows und macOS (VST2/VST3/CLAP/AU/AAX).",
+   "price": "gratis",
+   "source": {
+    "name": "KVR Audio",
+    "url": "https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774"
+   },
+   "maker": {
+    "name": "Full Bucket Music",
+    "url": "https://www.fullbucket.de/music/fbsubverb.html"
+   }
+  },
+  {
+   "id": "filipe-leitao-evolving-string-chords",
+   "category": "deals",
+   "title": "Filipe Leitão Evolving String Chords (gratis)",
+   "text": "Kostenloses Kontakt-Player-Instrument, das auf einer Taste komplette, sich entwickelnde Streicherakkorde spielt (Dur, Moll, sus4, übermäßig, vermindert, jeweils mit Umkehrungen). Benötigt Kontakt (Player) 8 oder neuer, NKS-kompatibel.",
+   "price": "gratis",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-evolving-string-chords-for-kontakt-player-by-filipe-leitao/"
+   },
+   "maker": {
+    "name": "Filipe Leitão",
+    "url": "https://store.filipeleitao.com/product/evolving-string-chords"
+   }
+  },
+  {
+   "id": "gratis-samples-samplescience-kaleodoscopic",
+   "category": "deals",
+   "title": "Gratis-Instrumente: SampleScience Kaleodoscopic Sounds u. a.",
+   "text": "Gearnews stellt mehrere kostenlose Sound-Pakete vor, darunter SampleScience Kaleodoscopic Sounds (Lo-Fi-Instrument für Decent Sampler, Soundbox, Kontakt und Sforzando) und zwei Reverbophone-Piano-Racks für Ableton Live von Expanding Sound. Dazu kommen Gratis-Samples u. a. von Goldbaby und Legowelt.",
+   "price": "gratis",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/waldorf-ni-ableton-samples-synthesizer-sound/"
+   },
+   "maker": {
+    "name": "SampleScience",
+    "url": "https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html"
+   }
+  },
+  {
+   "id": "native-instruments-komplete-26-sale",
+   "category": "deals",
+   "title": "Native Instruments: Komplete 26, Absynth 6 und Reaktor 6 reduziert",
+   "text": "Im NI-Sale gibt es Komplete 26 Standard für 269 EUR, Ultimate für 615 EUR und Collector's Edition für 979 EUR; Absynth 6 und Reaktor 6 kosten je 99 EUR. Separat ist der Synth Skanner XT für 4,96 EUR zu haben.",
+   "price": "bis zu 57 % Rabatt bis 30.12.2026; Skanner XT bis 04.01.2027",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/native-instruments-universal-audio-klevgrand-deal/"
+   },
+   "maker": {
+    "name": "Native Instruments",
+    "url": "https://www.native-instruments.com/"
+   }
+  },
+  {
+   "id": "uad-el8-distressor-native-37-eur",
+   "category": "deals",
+   "title": "Universal Audio EL8 Distressor Native für 37 EUR",
+   "text": "Die native Version der Empirical-Labs-Distressor-Emulation ist um 81 % reduziert.",
+   "price": "37 EUR (−81 %) bis 30.12.2026",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/native-instruments-universal-audio-klevgrand-deal/"
+   },
+   "maker": {
+    "name": "Universal Audio",
+    "url": "https://www.uaudio.com/"
+   }
+  },
+  {
+   "id": "eastwest-ancient-bundle",
+   "category": "deals",
+   "title": "EastWest Ancient Bundle −77 %",
+   "text": "Das Bundle mit Instrumenten für antike und archaische Klangwelten ist deutlich reduziert.",
+   "price": "ca. 125 USD / 139 EUR (−77 %) bis 24.01.2027",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/eastwest-ancient-bundle-deals/"
+   },
+   "maker": {
+    "name": "EastWest",
+    "url": "https://www.soundsonline.com/world-and-traditional/ancient-kingdom"
+   }
+  },
+  {
+   "id": "ujam-schmidt-vi-sale",
+   "category": "deals",
+   "title": "UJAM Schmidt Vi mit Gratis-Plugins",
+   "text": "Die Software-Version des Schmidt Eightvoice ist jetzt auch bei UJAM erhältlich; dort kostet sie 159 USD und es gibt drei weitere Plugins gratis dazu. Bei Waldorf und Schmidt liegt der Preis bei 179 EUR.",
+   "price": "159 USD bei UJAM inkl. 3 Gratis-Plugins (Enddatum nicht genannt)",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.com/schmidt-vi-synth/"
+   },
+   "maker": {
+    "name": "UJAM",
+    "url": "https://www.ujam.com/schmidt-vi/"
+   }
+  },
+  {
+   "id": "minimal-audio-holiday-sale",
+   "category": "deals",
+   "title": "Minimal Audio Holiday Sale",
+   "text": "Bis zu 80 % Rabatt auf alle Plugins und Bundles, z. B. Holiday FX Bundle (12 Plugins) für 329 USD, Ultimate Drum & Bass Bundle für 159 USD und Lucid + Layers für 79 USD.",
+   "price": "bis −80 % bis 05.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/minimal-audio-everything-bundle-plugins-presets-wavetable-packs-samples-on-sale/"
+   },
+   "maker": {
+    "name": "Minimal Audio",
+    "url": "https://www.minimal.audio/"
+   }
+  },
+  {
+   "id": "uvi-holiday-synth-market",
+   "category": "deals",
+   "title": "UVI Holiday Synth Market",
+   "text": "Ausgewählte Synth-Instrumente von UVI, darunter Digital Synsations und HX-20, sind stark reduziert, ab 19 USD/EUR.",
+   "price": "bis −75 % bis 27.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/uvi-holiday-synth-market-save-up-to-75-on-synth-instruments/"
+   },
+   "maker": {
+    "name": "UVI",
+    "url": "https://www.uvi.net/"
+   }
+  },
+  {
+   "id": "rob-papen-end-of-year-sale",
+   "category": "deals",
+   "title": "Rob Papen End of Year Sale",
+   "text": "Synths und Effekte von Rob Papen sind um bis zu 30 % reduziert, ab 17,50 USD; das eXplorer-11-Bundle kostet 349,30 USD.",
+   "price": "bis −30 % bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/rob-papen-end-of-year-sale-save-on-synths-effects/"
+   },
+   "maker": {
+    "name": "Rob Papen",
+    "url": "https://www.robpapen.com/"
+   }
+  },
+  {
+   "id": "pitch-innovations-end-of-year-sale",
+   "category": "deals",
+   "title": "Pitch Innovations End of Year Sale",
+   "text": "Rabatt auf Groove Shaper, Rhythm Box, Fluid Pitch, Fluid Chords, Eternal Arps, Loop2Kit und Sonic-Atlas-Erweiterungen.",
+   "price": "bis −68 % bis 15.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/pitch-innovations-pitchbend-chord-bending-plugins-sale/"
+   },
+   "maker": {
+    "name": "Pitch Innovations",
+    "url": "https://www.pitchinnovations.com/"
+   }
+  },
+  {
+   "id": "softube-weiss-deess-55-usd",
+   "category": "deals",
+   "title": "Softube Weiss Deess für 55 USD",
+   "text": "Der zweibandige Mastering-De-Esser nach dem Vorbild des Weiss DS1-MK3 ist bei Plugin Boutique stark reduziert.",
+   "price": "55 statt 199 USD (−72 %) bis 27.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/softube-weiss-deess-deesser-plugin-sale/"
+   },
+   "maker": {
+    "name": "Softube",
+    "url": "https://www.softube.com/"
+   }
+  },
+  {
+   "id": "ssl-g3-multibuscomp-29-usd",
+   "category": "deals",
+   "title": "SSL G3 MultiBusComp für 29 USD",
+   "text": "Der dreibandige Multiband-Buskompressor von Solid State Logic mit Sidechain und 4K-Drive ist bei AudioDeluxe reduziert.",
+   "price": "29 statt 99 USD bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/ssl-g3-multibuscomp-plugin-by-solid-state-logic-sale/"
+   },
+   "maker": {
+    "name": "Solid State Logic",
+    "url": "https://store.solidstatelogic.com/plug-ins/g3-multibuscomp"
+   }
+  },
+  {
+   "id": "slate-digital-vmr-deals",
+   "category": "deals",
+   "title": "Slate Digital: VMR Essentials, Mix Bundle One und Virtual Preamp Collection −50 %",
+   "text": "Bei AudioDeluxe kosten VMR Essentials (sechs Module wie FG-2A, The Monster und Revival) und die Virtual Preamp Collection (FG-73, FG-76) je 24,50 USD; auch Mix Bundle One ist um 50 % reduziert.",
+   "price": "je 24,50 USD bis 31.12.2026 (Mix Bundle One: −50 %)",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/vmr-essentials-plugin-collection-by-slate-digital-on-sale/"
+   },
+   "maker": {
+    "name": "Slate Digital",
+    "url": "https://slatedigital.com/"
+   }
+  },
+  {
+   "id": "flame-sound-vatra-39-usd",
+   "category": "deals",
+   "title": "Flame Sound VATRA für 39 USD",
+   "text": "Das Mix-Finisher-Plugin für Lautheit, Transienten, Sättigung und Klangformung (VST3/AU/AAX) ist bei Plugin Boutique reduziert. Eine eigene Herstellerseite war nicht zu ermitteln.",
+   "price": "39 statt 69 USD bis 04.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/vatra-effect-mastering-mixing-plugin-by-flame-sound-on-sale/"
+   }
+  },
+  {
+   "id": "the-him-dsp-ninja-advent",
+   "category": "deals",
+   "title": "The Him DSP: Ninja AB, Kick Ninja und Sub Ninja reduziert",
+   "text": "In einer Advent-Aktion bei Plugin Boutique kosten Kick Ninja 39 USD, Sub Ninja 23 USD, beide zusammen 68 USD und das Complete Bundle 97 USD. Eine eigene Herstellerseite war nicht zu ermitteln.",
+   "price": "bis 04.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/the-him-dsp-kick-ab-ninja-sub-plugins-on-sale/"
+   }
+  },
+  {
+   "id": "harrison-32classic-lookahead-sale",
+   "category": "deals",
+   "title": "Harrison 32Classic Channel Strip für 29 USD, Lookahead Compressor für 15 USD",
+   "text": "AudioDeluxe reduziert den 32Classic-Channel-Strip (EQ, Filter, Übertragersättigung, Kompressor, Gate) auf 29 USD und den AVA Lookahead Compressor auf 15 USD.",
+   "price": "29 bzw. 15 USD, zeitlich begrenzt",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/32classic-channel-effect-plugin-by-harrison-consoles-sale/"
+   },
+   "maker": {
+    "name": "Harrison Audio",
+    "url": "https://store.harrisonaudio.com/all-products/harrison-32classic-channel-strip"
+   },
+   "unchecked": true
+  }
+ ]
+}
