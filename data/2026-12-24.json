@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "surge-xt-1-4-0",
+   "category": "updates",
+   "title": "Surge XT 1.4.0",
+   "text": "Drei Jahre nach Version 1.3 bekommt der kostenlose Open-Source-Synth ein großes Update: Wavetable-Skripteditor mit Lua, Oberheim-Xpander-Filter, Faltungshall mit rund 490 Impulsantworten, Formula-Modulator mit bis zu 16 Ausgängen sowie verbesserte MPE- und Microtuning-Unterstützung. Dazu kommen 551 neue Patches und 158 neue Wavetables (VST3/AU/CLAP/LV2, macOS, Windows, Linux).",
+   "price": "gratis",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html"
+   },
+   "maker": {
+    "name": "Surge Synth Team",
+    "url": "https://surge-synth-team.org/"
+   }
+  },
+  {
+   "id": "reveal-sound-spire-1-5-5",
+   "category": "updates",
+   "title": "Reveal Sound Spire 1.5.5",
+   "text": "Das kostenlose Update macht Spire zum Wavetable-Synth: neuer Wavetable-Oszillator mit Ladefunktion für eigene Tabellen, MSEG-Modus für die LFOs, Spektrumanalyse, ein Shimmer-Hall-Algorithmus und eine frei skalierbare Oberfläche.",
+   "price": "Update gratis für Spire-Besitzer",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html"
+   },
+   "maker": {
+    "name": "Reveal Sound",
+    "url": "https://reveal-sound.com/"
+   }
+  },
+  {
+   "id": "zerodebug-touchable-pro-live-12",
+   "category": "updates",
+   "title": "Zerodebug touchAble Pro für Live 12 neu aufgebaut",
+   "text": "Die Touch-Steuerung für Ableton Live wurde für Live 12 neu entwickelt: Ansichten für 62 Live-Geräte inklusive Meld, Drift und Roar, Clip-Bearbeitung im Arrangement mit Wellenformen und Warp-Markern sowie MPE, Akkorde und Arpeggiator. Läuft auf iPad, iPhone und Android mit Live 10.1 bis 12.",
+   "price": "Grundfunktionen gratis, Vollversion im Monats-, Jahres- oder Lifetime-Abo; Update gratis für Bestandskunden",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/zerodebug-rebuilds-touchable-pro-for-live-12-out-now-on-ios-android/"
+   },
+   "maker": {
+    "name": "Zerodebug",
+    "url": "https://zerodebug.com/touchable/"
+   }
+  },
+  {
+   "id": "igor-vasiliev-noisespace-1-2",
+   "category": "updates",
+   "title": "Igor Vasiliev NoiseSpace 1.2",
+   "text": "Die App für Rausch-Texturen und Hintergrundklänge ist in Version 1.2 für iOS und macOS erschienen.",
+   "source": {
+    "name": "KVR Audio",
+    "url": "https://www.kvraudio.com/news/igor-vasiliev-updates-noisespace---noise-textures-and-backgrounds-to-v1-2-for-ios-and-macos-70792"
+   },
+   "unchecked": true
+  },
+  {
+   "id": "cozy-audio-time-room",
+   "category": "neuheiten",
+   "title": "Cozy Audio Time Room",
+   "text": "Multieffekt, der ein komplettes Studio mit 278 Geräten aus fünf Epochen (60er bis heute) in einem 20-Slot-Rack nachbildet, von Mikrofonen über Bandmaschinen bis zu Pedalen. Der eingebaute KI-Assistent Filo baut aus einer kurzen Beschreibung eine Kette und stellt die Regler ein (VST3/AU, macOS, Windows).",
+   "price": "Lite gratis; Time Room 79 statt 149 USD, Pro 99 statt 199 USD bis 05.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/cozy-audio-releases-time-room-multi-effect-plugin/"
+   },
+   "maker": {
+    "name": "Cozy Audio",
+    "url": "https://cozyaudio.net/time-room"
+   }
+  },
+  {
+   "id": "loot-audio-exo-tape",
+   "category": "neuheiten",
+   "title": "Loot Audio Exo-Tape",
+   "text": "Ambient-Instrument mit vier Tape- und Radio-Decks, 811 eingebauten Aufnahmen und Zugriff auf über 500.000 Cloud-Sounds, dazu ein 8-spuriger Modulationssequencer und Effekte wie Granular Cloud und Tape Echo (VST3/AU/Standalone, macOS, Windows, Linux).",
+   "price": "28 statt 40 USD bis 19.01.2027; Upgrade für Chordscape-Besitzer 19,99 USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/loot-audio-releases-exo-tape-infinite-ambient-tape-planetary-radio-receiver/"
+   },
+   "maker": {
+    "name": "Loot Audio",
+    "url": "https://www.lootaudio.com/"
+   }
+  },
+  {
+   "id": "korneff-audio-the-loog",
+   "category": "neuheiten",
+   "title": "Korneff Audio The LOOG",
+   "text": "Dreiband-Parametrik-EQ nach Vintage-Vorbild, der sich in einen dynamischen EQ mit Kompressor pro Band und externem Sidechain umschalten lässt. Dazu M/S-Betrieb, Drive-Regler und vier wählbare OP-Amp-Typen (VST3/AU/AAX, macOS, Windows, Linux).",
+   "price": "Einführungspreis 49,99 statt 99,99 USD, zeitlich begrenzt",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/korneff-audio-releases-the-loog-vintage-parametric-eq-with-dynamics-on-every-band/"
+   },
+   "maker": {
+    "name": "Korneff Audio",
+    "url": "https://korneffaudio.com/product/loog-parametric-eq/"
+   }
+  },
+  {
+   "id": "rapid-flow-omnifx",
+   "category": "neuheiten",
+   "title": "Rapid Flow omniFX",
+   "text": "Multieffekt mit zwölf Modulen (Filter, Sättigung, Tape, Faltung, Stereobreite, Chorus, Pitch, Clipper, Limiter u. a.), von denen sich bis zu 64 in beliebiger Reihenfolge verketten lassen. Viele Module haben einen Focus-Regler für den Frequenzbereich; Sidechain, Flanger, EQ und Kompressor sollen folgen (VST3/AU/AAX).",
+   "price": "Einführungspreis 46 statt 76 GBP (57 statt 95 USD)",
+   "source": {
+    "name": "Sound On Sound",
+    "url": "https://www.soundonsound.com/news/rapid-flow-introduce-omnifx"
+   },
+   "maker": {
+    "name": "Rapid Flow",
+    "url": "https://www.rapidflow.shop/products/omnifx"
+   }
+  },
+  {
+   "id": "beatsurfing-bluw",
+   "category": "neuheiten",
+   "title": "Beatsurfing BLUW",
+   "text": "Performance-Instrument für Akkordfolgen mit 2 bis 8 Akkorden, 17 Voicing-Strategien und bis zu drei Solo-Spuren, die den Akkorden folgen. Akkorde, Strumming, Bass und Solo lassen sich auf getrennte MIDI-Kanäle schicken; eine kostenlose Begleit-App für iOS und Android dient als Controller (VST3/AU).",
+   "price": "Early Bird 49 statt 99 USD/EUR bis 03.01.2027; Bundle mit DRUW 89 USD/EUR",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/beatsurfing-releases-bluw-chord-progression-and-solo-instrument/"
+   },
+   "maker": {
+    "name": "Beatsurfing",
+    "url": "https://beatsurfing.com/"
+   }
+  },
+  {
+   "id": "crow-hill-dot-allison-dulcet-choir",
+   "category": "neuheiten",
+   "title": "The Crow Hill Company Dot Allison Dulcet Choir",
+   "text": "Nachfolger von Dulcet Voice: ein Chor-Instrument mit Dot Allison und vier weiteren Sängerinnen und Sängern, aufgenommen in Edinburgh, bei dem die einzelnen Stimmen hörbar bleiben sollen (VST/VST3/AU/AAX).",
+   "price": "Early Access 79 statt 99 USD (69 statt 89 EUR) bis 31.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/the-crow-hill-company-releases-dot-allison-dulcet-choir/"
+   },
+   "maker": {
+    "name": "The Crow Hill Company",
+    "url": "https://thecrowhillcompany.com/explore/dulcet-choir/"
+   }
+  },
+  {
+   "id": "liquid-sky-sonic-weather-machine",
+   "category": "neuheiten",
+   "title": "Liquid Sky D-Vices Sonic Weather Machine",
+   "text": "Mischung aus Effektprozessor und Ambient-Synth, der beliebiges Audiomaterial in psychedelische Klanglandschaften verwandelt, mit Modulen wie Grain, Freeze, Sub Pulse, Shimmer und Chaos. Läuft als Plugin oder Standalone auf iPad, Mac und Windows; eine Hardware-Version ist für Ende 2027 geplant.",
+   "price": "Einführungspreis iPad 9,99 statt 14,99 EUR, Mac/PC 19,99 statt 27,27 EUR",
+   "source": {
+    "name": "Bonedo",
+    "url": "https://www.bonedo.de/artikel/liquid-sky-d-vices-sonic-weather-machine-fuer-klangexperimente/"
+   },
+   "maker": {
+    "name": "Liquid Sky D-Vices",
+    "url": "https://liquidskyeurope.com/collections/codes"
+   }
+  },
+  {
+   "id": "modbap-onething-mpc",
+   "category": "neuheiten",
+   "title": "Modbap oneTHNG-Plugins für Akai MPC",
+   "text": "Die Lo-Fi-Plugins Fidelity Theory, Wax Theory und Tape Theory laufen jetzt direkt auf MPC- und Force-Hardware ab Firmware 3.10.1, mit gleicher Klang-Engine wie am Rechner und für den Touchscreen angepasster Oberfläche. Die Lizenzen gelten nur für die Hardware, ohne iLok.",
+   "price": "Einführungspreis je Plugin 24,99 USD, MPC-Bundle 49,99 USD bis 31.12.2026",
+   "source": {
+    "name": "Amazona",
+    "url": "https://www.amazona.de/modbap-onethng-akai-mpc-lo-fi-plug-ins/"
+   },
+   "maker": {
+    "name": "Modbap",
+    "url": "https://in.modbap.com/plugins/mpc/"
+   }
+  },
+  {
+   "id": "mondo-loops-cavernverb",
+   "category": "neuheiten",
+   "title": "Mondo Loops CavernVERB",
+   "text": "Hall-Plugin mit fünf Modi, Shimmer, Modulation, Ducking, drei Drive-Varianten am Eingang und automatisierbarer Freeze-Funktion (VST3/AU/AAX, macOS, Windows).",
+   "price": "28 GBP / 35 USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/mondo-loops-releases-carvernverb-effect-plugin-vst3-au-aax/"
+   },
+   "maker": {
+    "name": "Mondo Loops",
+    "url": "https://mondoloops.com/products/cavernverb"
+   }
+  },
+  {
+   "id": "rave-generation-mod-3",
+   "category": "neuheiten",
+   "title": "Rave Generation MOD-3",
+   "text": "Bass-Synth nach dem Vorbild der Roland TB-303 mit Oszillator, Filter, Accent und Slide; zusätzliche MOD-Regler bringen Overdrive, längere Slides und ein selbstoszillierendes Filter. Mit dabei ist MOD-3 FX, das eigene Spuren durch dasselbe Filter schickt (VST3/AU).",
+   "price": "Einführungspreis 44 USD (−50 %) bis 27.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/rave-generation-releases-mod-3-bass-synthesizer-vst3-au/"
+   }
+  },
+  {
+   "id": "mks-mixing-automatir-macos",
+   "category": "gitarre",
+   "title": "MKS Mixing AutomatIR jetzt auch für macOS",
+   "text": "Der Cabinet-IR-Loader, der beim Spielen automatisch durch Impulsantworten schaltet, läuft nun auch auf Apple-Silicon-Macs (VST3/AU, ab macOS 11). Neu sind ein überarbeiteter Doubler, eine Anzeige der IR-Kurve und mehrere Fehlerbehebungen.",
+   "price": "7,99 USD; Update gratis",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/mks-mixing-updates-automatir-plugin-to-v1-7-incl-macos-support/"
+   },
+   "maker": {
+    "name": "MKS Mixing",
+    "url": "https://mksmixing.com/"
+   }
+  },
+  {
+   "id": "thomann-top-10-pedale-2026",
+   "category": "gitarre",
+   "title": "Die meistverkauften Pedale 2026 bei Thomann",
+   "text": "Auf Platz eins der Thomann-Verkaufsliste landet das Darkglass Anagram, vor dem Tone King Imperial Tri-Tube Preamp und den Boss-Loopern RC-600/RC-5. Weiter dabei sind u. a. Digitech The Drop, ProCo Rat 2, MXR MB301 Bass Synth und Strymon Cloudburst.",
+   "source": {
+    "name": "Gearnews",
+    "url": "https://www.gearnews.de/die-meistverkauften-pedale-2026-die-top-10-thomann/"
+   }
+  },
+  {
+   "id": "nam-captures-tone3000-anleitung",
+   "category": "gitarre",
+   "title": "Anleitung: eigene NAM-Captures erstellen und teilen",
+   "text": "Guitar World erklärt Schritt für Schritt, wie man mit Testsignal, Reamp-Box und Interface eigene Neural-Amp-Modeler-Captures aufnimmt und auf TONE3000 hochlädt, wo das Training stattfindet.",
+   "source": {
+    "name": "Guitar World",
+    "url": "https://www.guitarworld.com/gear/studio-recording-equipment/how-to-create-your-own-nam-captures-and-upload-them-for-any-guitarist-to-use"
+   },
+   "maker": {
+    "name": "TONE3000",
+    "url": "https://www.tone3000.com/capture"
+   }
+  },
+  {
+   "id": "klevgrand-speldosa-gratis",
+   "category": "deals",
+   "title": "Klevgrand Speldosa (gratis)",
+   "text": "Die gemeinsam mit Martin Molin von Wintergatan entwickelte Spieluhr gibt es zeitlich begrenzt kostenlos, in vier Varianten inklusive einer rückwärts klingenden Version, mit Dämpfung, Raumsimulation und Hall (VST3/AU/AAX).",
+   "price": "gratis statt 9,99 USD bis 06.01.2027",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/"
+   },
+   "maker": {
+    "name": "Klevgrand",
+    "url": "https://klevgrand.com/redeem/speldosa-2026"
+   }
+  },
+  {
+   "id": "pointless-audio-dustglass-gratis",
+   "category": "deals",
+   "title": "Pointless Audio DustGlass (gratis)",
+   "text": "Kostenloses Digital-Delay nach dem Vorbild des AMS DMX 15-80S mit bis zu vier Leseköpfen, alternden Wiederholungen, einem Dissolve-Regler für Granular-Wolken und Haze-Hall (VST3/AU/CLAP/AAX, auch Linux).",
+   "price": "gratis",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/"
+   },
+   "maker": {
+    "name": "Pointless Audio",
+    "url": "https://pointlessaudio.studio/plugins/dustglass/"
+   }
+  },
+  {
+   "id": "wa-production-christmas-bundle-gratis",
+   "category": "deals",
+   "title": "W.A. Production Creative Producer Christmas Bundle (gratis)",
+   "text": "Das Geschenkpaket enthält die Plugins ChromaBox (Exciter) und Noizzer (Rausch-Layer) sowie fünf Sample-Packs und DAW-Vorlagen; benötigt wird ein Konto beim Hersteller (VST3/AU/AAX).",
+   "price": "gratis bis 10.01.2027",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/"
+   },
+   "maker": {
+    "name": "W.A. Production",
+    "url": "https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle"
+   }
+  },
+  {
+   "id": "ample-sound-cloud-drum-4-gratis",
+   "category": "deals",
+   "title": "Ample Sound Cloud Drum 4 (gratis)",
+   "text": "Die kostenlose Steel-Tongue-Drum wurde auf die v4-Architektur mit Riffer-4-Engine, Zwei-Layer-Mixer und eingebauten Effekten gebracht (VST/VST3/AU/AAX/Standalone).",
+   "price": "gratis",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-cloud-drum-4-virtual-tongue-drum-by-ample-sound/"
+   },
+   "maker": {
+    "name": "Ample Sound",
+    "url": "https://www.amplesound.net/en/pro-pd.asp?id=27"
+   }
+  },
+  {
+   "id": "fracture-sounds-blueprint-choir-gratis",
+   "category": "deals",
+   "title": "Fracture Sounds Blueprint Choir (gratis)",
+   "text": "Kostenlose Chor-Library mit acht Sopranistinnen und Altistinnen, aufgenommen in Budapest, mit den Vokalen Ahh und Ohh sowie drei Atmosphären-Layern; läuft im kostenlosen Kontakt Player.",
+   "price": "gratis",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-blueprint-ethereal-voices-for-kontakt-by-fracture-sounds/"
+   },
+   "maker": {
+    "name": "Fracture Sounds",
+    "url": "https://fracturesounds.com/product/angelic-choir/"
+   }
+  },
+  {
+   "id": "vgtrumpet-vg-wind-sampler-gratis",
+   "category": "deals",
+   "title": "VGTrumpet VG Wind Sampler (gratis)",
+   "text": "Sampler, der aufgenommene Klänge automatisch stimmt, über die Tastatur verteilt und loopt; ausgelegt auf Blas- und Breath-Controller (VST3/AU/Standalone). Die Gratisversion erlaubt bis zu 12 Noten pro Instrument.",
+   "price": "gratis; Pro-Version 44,95 USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-vg-wind-sampler-for-windows-and-mac-by-vgtrumpet/"
+   },
+   "maker": {
+    "name": "VGTrumpet",
+    "url": "https://vgtrumpet.com/vg-wind-sampler/"
+   }
+  },
+  {
+   "id": "best-service-creator-essentials-gratis",
+   "category": "deals",
+   "title": "Best Service Creator Essentials: Viral Editing Sounds Vol. 1 (gratis)",
+   "text": "Über 600 lizenzfreie Soundeffekte für Videos (Swishes, Impacts, UI-Klicks) gibt es mit dem Code CREATE kostenlos.",
+   "price": "gratis statt 29 USD bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-creator-essentials-viral-editing-sounds-vol-1-limited-time/"
+   },
+   "maker": {
+    "name": "Best Service",
+    "url": "https://www.bestservice.com/en/creator_essentials_volume_1.html"
+   }
+  },
+  {
+   "id": "softube-icons-compressor-collection",
+   "category": "deals",
+   "title": "Softube Icons: The Compressor Collection für 99 USD",
+   "text": "Das Bundle mit den Kompressoren FET Mk II, OPTO und VCA ist bei Plugin Boutique deutlich reduziert.",
+   "price": "99 statt 299 USD (−67 %) bis 27.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/softube-icons-the-compressor-collection-on-sale/"
+   },
+   "maker": {
+    "name": "Softube",
+    "url": "https://www.softube.com/"
+   }
+  },
+  {
+   "id": "ssl-native-bus-compressor-2",
+   "category": "deals",
+   "title": "SSL Native Bus Compressor 2 für 19 USD",
+   "text": "Der Bus-Kompressor von Solid State Logic ist bei AudioDeluxe um 87 % reduziert.",
+   "price": "19 statt 149 USD (−87 %) bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/solid-state-logic-ssl-native-bus-compressor-2-plugin-sale/"
+   },
+   "maker": {
+    "name": "Solid State Logic",
+    "url": "https://www.solidstatelogic.com/"
+   }
+  },
+  {
+   "id": "bleass-peaks",
+   "category": "deals",
+   "title": "BLEASS Peaks für 29 USD",
+   "text": "Der polyphone, per MIDI spielbare Kreativfilter ist bei Plugin Boutique reduziert – nur noch heute.",
+   "price": "29 statt 49 USD (−40 %) bis 24.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/bleass-peaks-creative-filter-effect-plugin-on-sale/"
+   },
+   "maker": {
+    "name": "BLEASS",
+    "url": "https://www.bleass.com/"
+   }
+  },
+  {
+   "id": "synapse-audio-proxima",
+   "category": "deals",
+   "title": "Synapse Audio Proxima für 99 USD",
+   "text": "Der Synth nach einem analogen Vorbild von 1982 ist bei AudioDeluxe reduziert (VST3/AU/AAX).",
+   "price": "99 statt 139 USD bis 30.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/proxima-synthesizer-by-synapse-audio-on-sale/"
+   },
+   "maker": {
+    "name": "Synapse Audio",
+    "url": "https://www.synapse-audio.com/"
+   }
+  },
+  {
+   "id": "uvi-effects-sale",
+   "category": "deals",
+   "title": "UVI Effekt-Plugins bis −67 %",
+   "text": "Audio Plugin Deals reduziert UVI-Effekte wie Sparkverb, Phasor, Dual Delay X, Bloom, Rotary, Relayer und Plate.",
+   "price": "ab 26 USD pro Plugin, bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/uvi-effects-sale-plugins-on-sale/"
+   },
+   "maker": {
+    "name": "UVI",
+    "url": "https://www.uvi.net/"
+   }
+  },
+  {
+   "id": "xln-audio-holiday-sale",
+   "category": "deals",
+   "title": "XLN Audio Holiday Sale",
+   "text": "Bis zu 40 % Rabatt auf ausgewählte Effekte, Instrumente und Erweiterungen, darunter XO, RC-20 Retro Color V2 und Addictive Drums 2.",
+   "price": "bis −40 %, bis 08.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/xln-audio-creative-effects-instruments-plugins-bundles-expansions-sale/"
+   },
+   "maker": {
+    "name": "XLN Audio",
+    "url": "https://www.xlnaudio.com/"
+   }
+  },
+  {
+   "id": "heavyocity-winter-sale",
+   "category": "deals",
+   "title": "Heavyocity Winter Sale",
+   "text": "Über 70 Produkte sind reduziert, von hybriden Orchester-Instrumenten über Percussion bis zu Gitarren- und Bass-Libraries und FX-Plugins, darunter die neuen Brickwall Drums und Oblivion Drums.",
+   "price": "Rabatt je Produkt, bis 08.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/heavyocity-virtual-instruments-plugins-sale/"
+   },
+   "maker": {
+    "name": "Heavyocity",
+    "url": "https://heavyocity.com/collections/sale"
+   }
+  },
+  {
+   "id": "ugritone-christmas-sale",
+   "category": "deals",
+   "title": "Ugritone Christmas Sale",
+   "text": "Plugins, Drum-Kits und MIDI-Packs sind um 45 % reduziert, Bundles um 50 %; enthalten sind auch die Ampenstein-Gitarren-Amp-Sims und Trve Cab 2.0.",
+   "price": "−45 % bzw. −50 % auf Bundles, bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/ugritone-christmas-sale-drum-instruments-guitar-amps-plugins-midi-bundles/"
+   },
+   "maker": {
+    "name": "Ugritone",
+    "url": "https://ugritone.com/"
+   }
+  },
+  {
+   "id": "wa-production-instacomposer-4",
+   "category": "deals",
+   "title": "W.A. Production InstaComposer 4 für 29,90 USD",
+   "text": "Der MIDI-Generator für Melodien, Akkorde, Bass, Pads und Drums auf sechs Spuren ist stark reduziert.",
+   "price": "29,90 USD (−77 %) bis 31.12.2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/instacomposer-4-midi-plugin-by-w-a-production-on-sale/"
+   },
+   "maker": {
+    "name": "W.A. Production",
+    "url": "https://www.waproduction.com/plugins/view/instacomposer-4"
+   }
+  },
+  {
+   "id": "sample-logic-empyreal-atmosphere-designer",
+   "category": "deals",
+   "title": "Sample Logic Empyreal Atmosphere Designer für 49 USD",
+   "text": "Die Kontakt-Library mit über 1.100 Sounds und Presets für Atmosphären ist Teil der Unwrapped-Aktion (benötigt Kontakt-Vollversion ab 6.6).",
+   "price": "49 statt 299,99 USD (−84 %) bis 06.01.2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/sample-logic-empyreal-atmosphere-designer-kontakt-sale/"
+   },
+   "maker": {
+    "name": "Sample Logic",
+    "url": "https://www.samplelogic.com/products/empyreal-atmosphere-designer/"
+   }
+  },
+  {
+   "id": "aas-humble-bundle",
+   "category": "deals",
+   "title": "Applied Acoustics Systems Bundle für 25 USD",
+   "text": "Humble Bundle bietet Ultra Analog Session, Lounge Lizard Session, Strum Session, Objeq Delay und 15 Sound-Packs für AAS-Instrumente im Paket; ein Teil des Erlöses geht an einen guten Zweck.",
+   "price": "25 USD (27 EUR), rund 20 Tage, also bis etwa Mitte Januar 2027",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/applied-acoustics-bundle-get-aas-session-bundle-objeq-delay-15-sound-packs-for-25.html"
+   },
+   "maker": {
+    "name": "Applied Acoustics Systems",
+    "url": "https://www.applied-acoustics.com/"
+   }
+  }
+ ]
+}
