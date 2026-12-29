@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "studiologic-numa-player-3",
+   "category": "updates",
+   "title": "Studiologic Numa Player 3",
+   "text": "Der kostenlose Piano- und Keys-Player bekommt eine neue Engine, die große Piano-Libraries von der Festplatte streamt, einstellbare Saitenresonanz und Dämpfergeräusche, einen neuen Library-Browser sowie EQ, Delay und Reverb pro Zone. Dazu gibt es 47 Gratis-Sounds in fünf Libraries; läuft als VST3/AU/Standalone auf Windows, macOS und Linux sowie als AUv3 auf iOS und auf Android.",
+   "price": "Gratis",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/"
+   },
+   "maker": {
+    "name": "Studiologic",
+    "url": "https://www.studiologic-music.com/products/numaplayer/"
+   }
+  },
+  {
+   "id": "dropshot-audio-smackbox-2",
+   "category": "updates",
+   "title": "Dropshot Audio Smackbox 2.0",
+   "text": "Der Drum-Synth mit Sequencer mischt per Crossbreed-Fader zwei Drumkits stufenlos, wobei sich die Syntheseparameter jeder Trommel mitverändern. Neu sind außerdem Rhythmus-Generierung pro Pad, Aufnahme und Bearbeitung von Automationen, ein neuer Browser und eine Library mit 50 Kits und 619 Sounds (VST3/CLAP/Standalone für Win/Mac/Linux, AU).",
+   "price": "79 EUR; Demo ohne Zeitlimit",
+   "source": {
+    "name": "KVR Audio",
+    "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672"
+   },
+   "maker": {
+    "name": "Dropshot Audio",
+    "url": "https://dropshotaudio.com/smackbox"
+   }
+  },
+  {
+   "id": "melatonin-sine-machine-v28",
+   "category": "updates",
+   "title": "Melatonin Sine Machine v28 – jetzt auch fürs iPad",
+   "text": "Das Update für den additiven Synth bringt 86 neue Presets, einen Pitch-Ratio-Editor für eigene Teiltonstimmungen (etwa für Mikrotonales), Inharmonics-Sättigung, einen Legato-Modus, BPM-synchrone Hüllkurven und einen verbesserten Preset-Browser. Neu ist eine AUv3-Version fürs iPad; am Desktop läuft der Synth als VST3, AU, CLAP und Standalone.",
+   "price": "Update gratis; Desktop ab 60 USD; iPad-App 5,99 USD bis 15. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/melatonin-updates-sine-machine-synthesizer-to-v28-incl-themes-ipad-edition/"
+   },
+   "maker": {
+    "name": "Melatonin",
+    "url": "https://melatonin.dev/"
+   }
+  },
+  {
+   "id": "bespoke-synth-1-3",
+   "category": "updates",
+   "title": "Bespoke Synth 1.3",
+   "text": "Die kostenlose modulare Software zwischen Synthesizer und DAW erhält drei neue Sequenzer (Dot, Rhythm, Euclidean), neue Module wie Control Recorder und Audio Splitter, speicherbare Modul-Presets sowie 14-Bit-MIDI-CC und die Computertastatur als MIDI-Quelle. Bespoke läuft auf Windows, macOS und Linux und kann VST-, VST3- und LV2-Plugins laden.",
+   "price": "Gratis; freiwillige Unterstützung 20 oder 40 USD",
+   "source": {
+    "name": "Amazona",
+    "url": "https://www.amazona.de/bespoke-modularer-synthesizer-daw/"
+   },
+   "maker": {
+    "name": "Bespoke Synth",
+    "url": "https://www.bespokesynth.com"
+   }
+  },
+  {
+   "id": "you-love-her-plugin-updates",
+   "category": "updates",
+   "title": "YOU LOVE HER: Updates für FreeBasser, Smart EQ, VOX 3000 und All Rise",
+   "text": "Der kostenlose Bass-Synth FreeBasser bekommt 42 neue Bass-Samples, alle vier Plugins erhalten Pitch- und Mod-Wheels, Fehlerbehebungen und eine neue Hardware-Optik; All Rise erzeugt jetzt Riser in der Tonart des Songs. Parallel verlost der Hersteller das komplette Bundle über Instagram.",
+   "price": "FreeBasser gratis bis 15. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/you-love-her-updates-plugins-plugin-bundle-giveaway/"
+   },
+   "maker": {
+    "name": "YOU LOVE HER",
+    "url": "https://ylhcsd.com/collections/plugins"
+   }
+  },
+  {
+   "id": "jmk-clockstep-multi-2",
+   "category": "updates",
+   "title": "JMK Music Pedals CLOCKstep: MULTI 2.0",
+   "text": "Das kostenlose Firmware-Update für die MIDI-Clock- und Sync-Einheit bringt Tempo Match: Externe MIDI- und Modular-Geräte lassen sich zu einer Audioaufnahme synchronisieren, eine Assist-Funktion korrigiert dabei Tempoabweichungen. Außerdem folgt das Gerät per Follow Beat dem Tempo eines Drummers über MIDI oder Mikrofon.",
+   "price": "Update gratis; Gerät 199 GBP",
+   "source": {
+    "name": "Sound On Sound",
+    "url": "https://www.soundonsound.com/news/jmk-music-pedals-update-clockstep-multi"
+   },
+   "maker": {
+    "name": "JMK Music Pedals",
+    "url": "https://jmkmusicpedals.com/products/clockstep-multi"
+   }
+  },
+  {
+   "id": "creature-from-the-black-lamiera",
+   "category": "neuheiten",
+   "title": "Creature from the Black Lamiera",
+   "text": "Der Synth kommt ohne Oszillatoren und Samples aus und simuliert stattdessen in Echtzeit Metallkörper wie Bleche, Gongs, Tamtams und Röhren aus sieben Metallen, angeschlagen, gestrichen oder gekratzt. Dazu kommen MPE-Unterstützung, ein Pedalboard mit 16 Effekten und 39 Presets (VST3/AU/Standalone, Win/Mac).",
+   "price": "9 USD",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/creature-from-the-black-releases-lamiera-metal-sheet-synthesizer/"
+   },
+   "maker": {
+    "name": "Creature from the Black",
+    "url": "https://creaturefromtheblack.it/plugins/"
+   }
+  },
+  {
+   "id": "morevox-werkan-eq",
+   "category": "neuheiten",
+   "title": "MoReVoX WERKAN EQ",
+   "text": "Der Vintage-EQ für macOS ist einem seltenen deutschen Equalizer aus den späten 1970ern nachempfunden: zwei Shelves, bis zu vier Bänder, stufenloses Hochpassfilter, zuschaltbare Sättigung und eine Stereo-Verbreiterung (VST3/AU/AAX). Eine abgespeckte Gratisversion gibt es ebenfalls.",
+   "price": "Einführungspreis 9 USD statt 39 USD bis 2. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/morevox-releases-werkan-eq-effect-plugin-for-macos/"
+   },
+   "maker": {
+    "name": "MoReVoX",
+    "url": "https://www.morevox.com/web/werkan-eq.php"
+   }
+  },
+  {
+   "id": "zerosize-audio-gizmo",
+   "category": "neuheiten",
+   "title": "Zerosize Audio Gizmo – Ensoniq-Fizmo-Emulation als Gratis-Beta",
+   "text": "Das ROM-basierte Plugin emuliert den Transwave-Synth Ensoniq Fizmo von 1998 mit vierfacher Multitimbralität, 58 Wellenformen, Multimode-Filter, Mod-Matrix, 41 Effektalgorithmen und Arpeggiator. Die frühe Beta gibt es als VST3, AU und CLAP für Win/Mac/Linux; das Original-ROM wird benötigt.",
+   "price": "Gratis (Beta)",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/zerosize-audio-gizmo-an-ensoniq-fizmo-synthesizer-emulator.html"
+   },
+   "maker": {
+    "name": "Zerosize Audio (GitHub)",
+    "url": "https://github.com/zerosize-audio/gizmo"
+   }
+  },
+  {
+   "id": "the-usual-suspects-flv99",
+   "category": "neuheiten",
+   "title": "The Usual Suspects FLV99 – Yamaha-SY99-Emulation in der Closed Alpha",
+   "text": "Das Emulator-Team arbeitet an einer ROM-basierten Nachbildung des FM/AWM2-Synths Yamaha SY99 von 1991, inklusive Editor für FM-Operatoren, Wave-RAM und Filter sowie Import von Original-Sounds. Die Closed Alpha steht vorerst nur Discord-Unterstützern offen; geplant sind VST2/VST3/AU/LV2/CLAP für Win/Mac/Linux.",
+   "source": {
+    "name": "Synth Anatomy",
+    "url": "https://synthanatomy.com/2026/12/the-usual-suspects-flv99-a-yamaha-sy99-emulator.html"
+   },
+   "maker": {
+    "name": "The Usual Suspects",
+    "url": "https://theusualsuspects.io/"
+   }
+  },
+  {
+   "id": "alonso-sound-revealed-serum-2-ambient-signal",
+   "category": "neuheiten",
+   "title": "Alonso Sound Revealed Serum 2 Ambient Signal",
+   "text": "Die Soundbank für Serum 2 enthält 50 atmosphärische Presets (Arps, Bässe, Drones, Pads) samt MIDI-Dateien und ist der erste Teil einer geplanten Trilogie.",
+   "price": "Einführungspreis 20 USD bis 31. Dezember 2026, mit Code HOLIDAY weitere 30 % Rabatt",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/alonso-sound-introduces-revealed-serum-2-ambient-signal/"
+   },
+   "maker": {
+    "name": "Alonso Sound",
+    "url": "https://www.alonso-sound.com/product/revealed-serum-2-ambient-signal/"
+   }
+  },
+  {
+   "id": "nereus-audio-nereid-1-3",
+   "category": "gitarre",
+   "title": "Nereus Audio Nereid 1.3 – Gitarren-Synth-Plugin",
+   "text": "Das Plugin wandelt Gitarrenspiel inklusive Akkorden in Synth-Klänge um. Version 1.3 verbessert die Notenerkennung (schneller bei Palm Mutes und tiefen Tönen, weniger Fehltöne beim Strumming), bringt ein neues Interface, einen Sampler mit Granular-Modus, 23 spektrale Sounds und drei neue Effekte (VST3/AU/Standalone, Win/Mac).",
+   "price": "Update gratis; neu 27 USD statt 39 USD bis 31. Dezember 2026",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/nereus-audio-updates-nereid-guitar-synth-plugin-to-v1-3/"
+   },
+   "maker": {
+    "name": "Nereus Audio",
+    "url": "https://nereusaudio.gumroad.com/l/nereid"
+   }
+  },
+  {
+   "id": "guitar-flatter",
+   "category": "gitarre",
+   "title": "Guitar Flatter macht Gitarre und Bass zum Fretless-Instrument",
+   "text": "Die Hülle wird wie ein Kapodaster über das Griffbrett geschoben und macht ohne Umbau aus einer vorhandenen Gitarre ein bundloses Instrument; die Montage soll ohne Werkzeug etwa fünf Minuten dauern. Es gibt Versionen für Klassik-, Fender- und Gibson-Gitarren sowie für Bass.",
+   "price": "59,75 USD (Gitarre), 64,70 USD (Bass)",
+   "source": {
+    "name": "Guitar World",
+    "url": "https://www.guitarworld.com/gear/accessories/guitar-flatter-fretless-sleeve"
+   },
+   "maker": {
+    "name": "Guitar Flatter",
+    "url": "https://guitarflatter.com/collections/guitar-flatters"
+   }
+  },
+  {
+   "id": "izotope-trash-gratis",
+   "category": "deals",
+   "title": "iZotope Trash gratis über iZotope Japan",
+   "text": "iZotope Japan verschenkt die Vollversion des Distortion- und Filter-Plugins Trash (VST3/AU/AAX, Win/Mac). Die Aktion richtet sich offiziell an Japan, funktioniert laut Bericht aber teils auch international; die Seriennummer kommt per Mail nach Ausfüllen eines japanischen Formulars.",
+   "price": "Gratis statt 99 USD bis 3. Januar 2027 (23:59 Uhr japanischer Zeit) oder solange Lizenzen reichen",
+   "source": {
+    "name": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/"
+   },
+   "maker": {
+    "name": "iZotope",
+    "url": "https://izotope.com/pages/product-downloads/trash"
+   }
+  },
+  {
+   "id": "ocean-swift-pianina-simplistic-gratis",
+   "category": "deals",
+   "title": "Ocean Swift Pianina Simplistic (gratis)",
+   "text": "Das schlichte E-Piano läuft im kostenlosen DevOcean Player (VST3/AU/Standalone, Win/Mac, NKS) und ist ohne Einschränkungen gratis. Die größere Pianina Eclectric ist derzeit reduziert.",
+   "price": "Gratis; Pianina Eclectric 21 EUR statt 35 EUR",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/free-pianina-simplistic-electric-piano-for-devocean-player/"
+   },
+   "maker": {
+    "name": "Ocean Swift",
+    "url": "https://oceanswift.net/product/pianina-simplistic/"
+   }
+  },
+  {
+   "id": "adsr-end-of-year-sale",
+   "category": "deals",
+   "title": "ADSR End of Year Sale",
+   "text": "ADSR reduziert Plugins, Sample-Packs und Kurse und bietet neun Plugin-Bundles an, etwa von United Plugins (27,99 USD), MeldaProduction (39,99 USD), Audified (59 USD) und Carbonated Audio (24 USD).",
+   "price": "Bis zu 70 % (Werbung: bis zu 98 %) bis 7. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/adsr-end-of-year-sale-plugins-sounds-and-courses/"
+   },
+   "maker": {
+    "name": "ADSR Sounds",
+    "url": "https://www.adsrsounds.com/"
+   }
+  },
+  {
+   "id": "excite-audio-vision-4x-deal",
+   "category": "deals",
+   "title": "Excite Audio VISION 4X für 49 USD",
+   "text": "Der zusammen mit Noisia entwickelte Analyzer mit vier Ansichten ist bei Plugin Boutique reduziert.",
+   "price": "49 USD statt 89 USD bis 11. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/excite-audio-vision-4x-analyzer-plugin-sale/"
+   }
+  },
+  {
+   "id": "vicious-antelope-troy-bundle-deal",
+   "category": "deals",
+   "title": "Vicious Antelope Troy Bundle für Omnisphere 3",
+   "text": "Das Paket mit zwölf cineastischen Soundbanks für Spectrasonics Omnisphere ist bei VST Alarm um 85 % reduziert.",
+   "price": "19 USD (−85 %) bis 9. Januar 2027",
+   "source": {
+    "name": "Rekkerd",
+    "url": "https://rekkerd.org/troy-bundle-for-omnisphere-3-by-vicious-antelope-on-sale/"
+   }
+  }
+ ]
+}
