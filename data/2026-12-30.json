@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "tal-sampler-5",
+   "category": "updates",
+   "title": "TAL-Sampler 5",
+   "text": "Das kostenlose Major-Update verdoppelt die Polyphonie auf 24 Stimmen, bringt einen Formant-Stretch-Modus, den Import von Kontakt-NCW-Samples (verschlüsselte NKIs nicht) sowie bis zu acht überlappende Mappings pro Note mit eigenen AHDSR-Hüllkurven und Round-Robin. Dazu kommen ein neuer parametrischer EQ und ein überarbeiteter Mapping-Editor; läuft als VST, VST3, AU, CLAP und AAX auf Windows, macOS und Linux.",
+   "price": "Update gratis; neu derzeit 47,20 EUR zzgl. MwSt. statt 59 EUR (zeitlich begrenzt)",
+   "source": {"name": "Synth Anatomy", "url": "https://synthanatomy.com/2026/12/tal-sampler-v5-multi-sampler-plugin-gets-free-major-update.html"},
+   "maker": {"name": "TAL Software", "url": "https://tal-software.com/products/tal-sampler"}
+  },
+  {
+   "id": "apu-loudness-series-7-0-1",
+   "category": "updates",
+   "title": "APU Software Loudness Series 7.0.1",
+   "text": "Alle neun Plugins der Loudness-Reihe bekommen eine neu gestaltete Oberfläche mit hellem und dunklem Theme, editierbare Werks-Presets und schärfere Anzeigen. Die ARA-Versionen von Leveler und Optimizer erhalten zahlreiche Fixes, ein kompaktes Layout und Unterstützung für die Ableton-Live-13-Beta.",
+   "price": "Meter und Spectrum Analyzer gratis, übrige Plugins je 40 USD",
+   "source": {"name": "KVR Audio", "url": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901"},
+   "maker": {"name": "APU Software", "url": "https://apu.software/download/"}
+  },
+  {
+   "id": "qtractor-1-7-2",
+   "category": "updates",
+   "title": "Qtractor 1.7.2 (Linux-DAW)",
+   "text": "Die Open-Source-DAW für Linux bringt zum Jahresende einen Theme-Preset-Manager mit portablen .qth-Dateien und zeigt im Piano-Roll mehrere gleichzeitig gespielte Noten an. Dazu kommen Fixes für MIDI-Bank-Select, MP3-Seeking und zwei Abstürze im Audio-Editor.",
+   "price": "Gratis (Open Source, GPL)",
+   "source": {"name": "KVR Audio", "url": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894"},
+   "maker": {"name": "rncbc.org", "url": "https://www.rncbc.org"}
+  },
+  {
+   "id": "the-usual-suspects-open-betas-und-alphas",
+   "category": "neuheiten",
+   "title": "The Usual Suspects: Blue Giant, SoniqVX und Goldfinger als Gratis-Beta, Draco und NodalRed3 in der Alpha",
+   "text": "Das Emulations-Team hat über die Feiertage drei kostenlose Open-Beta-Plugins veröffentlicht: Blue Giant (Novation Supernova II), SoniqVX (Ensoniq VFX/SD-1) und Goldfinger (Waldorf Q); die Firmware der Originale muss man selbst beisteuern. Neu in der Closed Alpha für Unterstützer sind Draco (Roland D-70) und NodalRed3 (Nord Lead 3/Rack 3).",
+   "price": "Open Betas gratis; Alpha-Zugang ab 20 GBP Spende",
+   "source": {"name": "Bonedo", "url": "https://www.bonedo.de/artikel/the-usual-suspects-blue-giant-soniqvx-goldfinger-erhaeltlich/"},
+   "maker": {"name": "The Usual Suspects", "url": "https://theusualsuspects.io/"}
+  },
+  {
+   "id": "bleass-spectral-gate",
+   "category": "neuheiten",
+   "title": "BLEASS Spectral Gate (gratis)",
+   "text": "Das FFT-basierte Gate dämpft einzelne Frequenzbänder, die unter einem Schwellenwert liegen – wahlweise manuell oder relativ zur lautesten Frequenz, auch getrennt für Mitte und Seiten. Zusatzregler wie Tilt, Sharpness und Low/High Cut erlauben kreative Klangformung; VST3, AAX und CLAP für Windows, macOS und Linux.",
+   "price": "Gratis (soll dauerhaft kostenlos bleiben)",
+   "source": {"name": "Amazona.de", "url": "https://www.amazona.de/bleass-spectral-gate-kostenloses-spectral-gate-plug-in/"},
+   "maker": {"name": "BLEASS", "url": "https://www.bleass.com/spectral-gate/"}
+  },
+  {
+   "id": "analogx-ax-h2",
+   "category": "neuheiten",
+   "title": "AnalogX AX-H2 Vintage Program EQ",
+   "text": "Das Plugin emuliert per neuronalem Modelling einen Pultec-artigen Programm-EQ mit je einem umschaltbaren Bass- und Höhenband zum Anheben und Absenken. Optional läuft die Berechnung auf der GPU; dazu gibt es Auto-Gain, Mix-Regler, Filter und neuronales Oversampling (VST3/AU/AAX).",
+   "price": "Einführungspreis 34,99 GBP statt 49,99 GBP bis 31. Dezember 2026",
+   "source": {"name": "Sound On Sound", "url": "https://www.soundonsound.com/news/analogx-release-ax-h2-vintage-program-eq"},
+   "maker": {"name": "AnalogX", "url": "https://analogx.co.uk/ax-h2-program-equaliser"}
+  },
+  {
+   "id": "audiokit-pro-super-808-drums",
+   "category": "neuheiten",
+   "title": "AudioKit Pro Super 808 Drums",
+   "text": "Die TR-808-Emulation für iOS und macOS synthetisiert 16 Instrumente ohne Samples, teils mit wählbaren Modi (etwa RD-9- oder TR-8-Kick), und bietet einen Sequencer mit Flams, Ratchets und Polyrhythmen. Dazu kommen Effektkette, 12 Einzelausgänge, Ableton Link sowie Export als MIDI, Stems oder WAV (Standalone und AUv3).",
+   "price": "Einführungspreis 4,99 USD (5,99 EUR) statt 19,99 USD; Enddatum unbekannt",
+   "source": {"name": "Synth Anatomy", "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html"},
+   "maker": {"name": "AudioKit Pro", "url": "https://audiokitpro.com/releasedsuper808/"}
+  },
+  {
+   "id": "liquid-sky-sonic-weather-machine",
+   "category": "neuheiten",
+   "title": "Liquid Sky D-Vices Sonic Weather Machine",
+   "text": "Halb Effekt, halb Drone-Synth: Das Tool verwandelt Drums, Synths, Stimmen oder Field Recordings in sich wandelnde Ambient-Landschaften. Erhältlich für iPad (AUv3), macOS (VST3/AU) und Windows (VST3), jeweils auch als Standalone.",
+   "price": "iPad 9,99 EUR statt 14,99 EUR bis 1. Januar 2027; Desktop 19,99 EUR statt 27,27 EUR zzgl. MwSt.",
+   "source": {"name": "Amazona.de", "url": "https://www.amazona.de/liquid-sky-d-vices-sonic-weather-machine/"},
+   "maker": {"name": "Liquid Sky", "url": "https://liquidskyeurope.com/products/liquid-sky-d-vices-sonic-weather-machine"}
+  },
+  {
+   "id": "fender-japan-thinline-deluxe-hybrid-ii-sandblast",
+   "category": "gitarre",
+   "title": "Fender Japan: Telecaster Thinline Deluxe und Hybrid-II-Sandblast-Serie",
+   "text": "Fender Japan hat kurz vor Weihnachten eine limitierte Telecaster Thinline Deluxe mit Lollar-DC-90-Pickups sowie sandgestrahlte Esche-Modelle der Hybrid-II-Reihe (HH Strat, Jazzmaster, P-Bass) vorgestellt. Laut Gearnews sind alle Modelle im japanischen Fender-Shop bereits ausverkauft.",
+   "price": "Thinline Deluxe 341.000 JPY; Hybrid II Sandblast 159.500–174.900 JPY",
+   "source": {"name": "Gearnews.com", "url": "https://www.gearnews.com/guitar-journal-fender-japan-telecaster-thinline-deluxe-hybrid-ii-sandblast-more/"},
+   "maker": {"name": "Fender Japan", "url": "https://jp.fender.com/collections/electric-guitars"}
+  },
+  {
+   "id": "orange-tuner-app",
+   "category": "gitarre",
+   "title": "Orange Tuner: kostenlose Stimmgeräte-App",
+   "text": "Orange Amplification bietet eine kostenlose chromatische Tuner-App für iOS und Android an, die Gitarren (auch Sieben- und Mehrsaiter), Bass und Ukulele stimmt. Sie zeigt die Abweichung im VU-Meter-Stil und bringt über 20 Stimmungs-Presets mit.",
+   "price": "Gratis",
+   "source": {"name": "Gearnews.com", "url": "https://www.gearnews.com/guitar-journal-fender-japan-telecaster-thinline-deluxe-hybrid-ii-sandblast-more/"},
+   "maker": {"name": "Orange Tuner im App Store", "url": "https://apps.apple.com/gb/app/orange-tuner/id6839239747"}
+  },
+  {
+   "id": "vemuram-las-lunas-test",
+   "category": "gitarre",
+   "title": "Test: Vemuram Las Lunas",
+   "text": "Bonedo testet das analoge Distortion/Overdrive-Pedal des japanischen Boutique-Herstellers, das auf den Brown Sound der späten 70er zielt. Zwei Distortion-Modi mit eigenen Saturation-Trimmern und eine passive Dreiband-Klangregelung bringen ihm 4,5 von 5 Punkten ein.",
+   "price": "469 EUR",
+   "source": {"name": "Bonedo", "url": "https://www.bonedo.de/artikel/vemuram-las-lunas-nicht-nur-brown-sound-vom-feinsten/"},
+   "maker": {"name": "Vemuram", "url": "https://vemuram.com/products.html"}
+  },
+  {
+   "id": "mr-black-cat-test",
+   "category": "gitarre",
+   "title": "Test: Mr. Black CAT",
+   "text": "Premier Guitar bewertet die RAT-inspirierte Distortion mit 4,5 von 5 Punkten: offener und feiner regelbar als ein RAT 2, aber mit etwas weniger rotziger Kante. Die Clipping-Stufe stammt aus dem Friday Club Fury Six-6.",
+   "price": "149 USD (Straßenpreis)",
+   "source": {"name": "Premier Guitar", "url": "https://www.premierguitar.com/reviews/pedals/mr-black-cat-review"},
+   "maker": {"name": "Mr. Black", "url": "https://mrblackpedals.com"}
+  },
+  {
+   "id": "thomann-bestseller-pedale-2026",
+   "category": "gitarre",
+   "title": "Die meistverkauften Pedale 2026 bei Thomann",
+   "text": "Gearnews listet Thomanns Top 10 der Effektpedale 2026: Angeführt wird sie vom ProCo RAT 2 vor Boss SD-1 und TU-3; dahinter folgen unter anderem Digitech The Drop, Boss GE-7 und DS-1 sowie zwei günstige Harley-Benton-Pedale.",
+   "source": {"name": "Gearnews.com", "url": "https://www.gearnews.com/best-selling-pedals-2026-thomanns-top-10-models/"}
+  },
+  {
+   "id": "best-service-happy-new-year-codes",
+   "category": "deals",
+   "title": "Best Service: Happy-New-Year-Gutscheincodes",
+   "text": "Best Service gewährt mit gestaffelten Codes einen festen Nachlass ab einem Mindestbestellwert; pro Bestellung gilt ein Code. Ausgenommen sind Gutscheine, Vienna-Vouchers und Servicegebühren.",
+   "price": "HNY15: 15 EUR ab 100 EUR, HNY30: 30 EUR ab 200 EUR, HNY50: 50 EUR ab 300 EUR; bis 4. Januar 2027",
+   "source": {"name": "Best Service", "url": "https://www.bestservice.com/en/deals/happy_new_year_2027_promo_code_8390.html"}
+  },
+  {
+   "id": "musiclab-new-year-sale",
+   "category": "deals",
+   "title": "MusicLab New Year Sale (virtuelle Gitarren)",
+   "text": "Die Gitarren-Instrumente von MusicLab sind reduziert, darunter RealStrat 6, RealRick 6, RealGuitar 6 und RealTele; Upgrades auf Version 6 kosten 25 EUR.",
+   "price": "z. B. RealStrat 6 und RealRick 6 je 69 EUR statt 139 EUR, RealGuitar 6 119 EUR statt 199 EUR; bis 6. Januar 2027",
+   "source": {"name": "Best Service", "url": "https://www.bestservice.com/en/deals/musiclab_new_year_sale_8395.html"},
+   "maker": {"name": "MusicLab", "url": "https://musiclab.com/"}
+  },
+  {
+   "id": "heritage-audio-lang-500-series-collection",
+   "category": "deals",
+   "title": "Heritage Audio LANG Electronics 500 Series Collection reduziert",
+   "text": "Plugin Boutique führt die Channel-Strip-Sammlung von Heritage Audio neu unter den Deals.",
+   "price": "60 USD statt 99 USD (−39 %) bis 15. Januar 2027",
+   "source": {"name": "Plugin Boutique", "url": "https://www.pluginboutique.com/deals?sort=new_deals"},
+   "maker": {"name": "Heritage Audio", "url": "https://heritageaudio.com/"},
+   "unchecked": true
+  }
+ ]
+}
