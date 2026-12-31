@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-31",
+  "items": [
+   {
+    "id": "arturia-spark-2-5",
+    "title": "Arturia Spark 2.5 – letztes Update für die Software-Drummachine"
+   },
+   {
+    "id": "ujam-schmidt-vi",
+    "title": "UJAM Schmidt Vi – Schmidt Eightvoice als Plugin"
+   },
+   {
+    "id": "hugo-brangwyn-hb-80",
+    "title": "Hugo Brangwyn HB-80 – CS-80-Emulation mit MPE"
+   },
+   {
+    "id": "amxos-nimbus-stereo-utility-mpc",
+    "title": "AMXOS: Nimbus, Stereo Utility und Ghostprint/Grave Static für MPC"
+   },
+   {
+    "id": "photondsp-3d-gammadelay-wideengine",
+    "title": "PhotonDSP 3D GammaDelay und 3D WideEngine"
+   },
+   {
+    "id": "atix-universe-rotofield",
+    "title": "Atix Universe Rotofield"
+   },
+   {
+    "id": "rast-sound-newlimit",
+    "title": "Rast Sound NewLimit"
+   },
+   {
+    "id": "gooey-audio-gooey-delay",
+    "title": "Gooey Audio Gooey Delay"
+   },
+   {
+    "id": "audio-spices-spice-kits",
+    "title": "Audio Spices Spice Kits"
+   },
+   {
+    "id": "alonso-showcase-2026",
+    "title": "Alonso Sound Showcase [2026 Edition]"
+   },
+   {
+    "id": "mercuriall-ampbox-distortus-maximus-reverb-next",
+    "title": "Mercuriall Ampbox: zwei neue Gratis-Effekte"
+   },
+   {
+    "id": "peavey-nashville-400-preamp",
+    "title": "Peavey Nashville 400 Preamp-Pedal"
+   },
+   {
+    "id": "bognar-st-ultimate",
+    "title": "Bognar Electronics ST-Ultimate – Schlagbrett mit 50 Pickup-Sounds"
+   },
+   {
+    "id": "swivel-audio-sum1-gratis",
+    "title": "Swivel Audio Sum1 gratis (begrenzte Zeit)"
+   },
+   {
+    "id": "venus-theory-forms-tines-free",
+    "title": "Venus Theory forms:tines Free Edition"
+   },
+   {
+    "id": "empirical-labs-el8-distressor-29-usd",
+    "title": "Universal Audio Empirical Labs EL8 Distressor für 29 USD"
+   },
+   {
+    "id": "plugin-alliance-umfrage-25-usd",
+    "title": "Plugin Alliance: 25-USD-Gutschein für fünfminütige Umfrage"
+   },
+   {
+    "id": "excite-audio-evolve-dark-matter-39-usd",
+    "title": "Excite Audio Evolve Dark Matter für 39 USD"
+   },
+   {
+    "id": "leap-into-void-new-year-sale",
+    "title": "Leap Into Void: 40 % auf alle Soundsets"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "items": [
    {

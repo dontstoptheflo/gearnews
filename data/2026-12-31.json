@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "arturia-spark-2-5",
+   "category": "updates",
+   "title": "Arturia Spark 2.5 – letztes Update für die Software-Drummachine",
+   "text": "Arturia schickt die Drummachine-Software Spark 2 mit Version 2.5 in den Ruhestand: Das kostenlose Update bringt native Apple-Silicon-Unterstützung, VST3 mit 15 zusätzlichen Stereo-Ausgängen und ein auf bis zu 200 % skalierbares Fenster. Laut Arturia ist es die letzte Version; unter Windows sind nun 64-Bit-System und -Host Pflicht.",
+   "price": "kostenlos",
+   "source": {"name": "Synth Anatomy", "url": "https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html"},
+   "maker": {"name": "Arturia", "url": "https://www.arturia.com/support/downloads-manuals/product/spark2"}
+  },
+  {
+   "id": "ujam-schmidt-vi",
+   "category": "neuheiten",
+   "title": "UJAM Schmidt Vi – Schmidt Eightvoice als Plugin",
+   "text": "UJAM bildet den nicht mehr gebauten Analog-Flaggschiff-Synth Schmidt Eightvoice per Schaltungsmodellierung nach, inklusive kompletter Bedienoberfläche, zwei Signalwegen mit Moog- und Oberheim-inspirierten Filtern und den 490 Presets der Hardware. Dazu kommen MPE, ein Zufallsgenerator und wahlweise Breitbild- oder geteilte Ansicht.",
+   "price": "Einführungspreis 159 USD, dazu drei UJAM-Plugins (Select 3) gratis; Enddatum nicht genannt",
+   "source": {"name": "Sound On Sound", "url": "https://www.soundonsound.com/news/ujam-release-schmidt-vi"},
+   "maker": {"name": "UJAM", "url": "https://www.ujam.com/schmidt-vi"}
+  },
+  {
+   "id": "hugo-brangwyn-hb-80",
+   "category": "neuheiten",
+   "title": "Hugo Brangwyn HB-80 – CS-80-Emulation mit MPE",
+   "text": "Die Yamaha-CS-80-Nachbildung basiert auf mehreren gesampelten Originalgeräten und bringt die 22 Werks-Presets plus über 80 weitere Klänge, ein Ribbon, MPE sowie Hall und Delay im Stil früher Digitalgeräte mit. Läuft als VST3, AU und Standalone auf Windows und macOS; eine eingeschränkte Gratis-Version ist ebenfalls erhältlich.",
+   "price": "49 GBP; Free-Version kostenlos",
+   "source": {"name": "Amazona", "url": "https://www.amazona.de/hugo-brangwyn-hb-80-cs-80-emulation-mit-mpe/"},
+   "maker": {"name": "Hugo Brangwyn", "url": "https://hugobrangwyn.com"}
+  },
+  {
+   "id": "amxos-nimbus-stereo-utility-mpc",
+   "category": "neuheiten",
+   "title": "AMXOS: Nimbus, Stereo Utility und Ghostprint/Grave Static für MPC",
+   "text": "AMXOS veröffentlicht den Vierband-Aufwärtsexpander AMX Nimbus und das kostenlose Stereo-Werkzeug AMX Stereo Utility (drei Bänder, Korrelationsmesser, M/S-Abhöre) als VST3, AU, AAX, CLAP und Standalone. Außerdem laufen die Effekte Ghostprint (Klangcharakter-Übertragung) und Grave Static (Granular-Echos) jetzt direkt auf Akai-MPC-Hardware und in MPC 3 Desktop.",
+   "price": "Nimbus 30 USD, Stereo Utility gratis, Ghostprint for MPC 30 USD, Grave Static for MPC 20 USD",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/"},
+   "maker": {"name": "AMXOS", "url": "https://amxos.io/"}
+  },
+  {
+   "id": "photondsp-3d-gammadelay-wideengine",
+   "category": "neuheiten",
+   "title": "PhotonDSP 3D GammaDelay und 3D WideEngine",
+   "text": "Zwei Effekte mit drehbarer 3D-Oberfläche: GammaDelay ist ein Bandecho mit 20 modellierten Tape-Prozessen und automatischer Entmaskierung der Wiederholungen, WideEngine ein Fünfband-Stereoverbreiterer mit Haas-, Detune- und Raumfunktionen. Nur VST3 für Windows 10/11.",
+   "price": "je 49 USD, 14 Tage Testversion",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/photondsp-releases-3d-gammadelay-3d-wideengine-fully-interactive-3d-virtual-audio-devices/"},
+   "maker": {"name": "PhotonDSP", "url": "https://photondsp.com/"}
+  },
+  {
+   "id": "atix-universe-rotofield",
+   "category": "neuheiten",
+   "title": "Atix Universe Rotofield",
+   "text": "Ein Panorama-Modulator, der Signale auf Umlaufbahnen statt nur links-rechts bewegt, mit getrennter Amplituden- und Frequenzmodulation, Phasenversatz pro Stufe sowie Tempo-Sync oder freier Rate. Erhältlich als VST3 für Windows.",
+   "price": "66 USD",
+   "source": {"name": "KVR Audio", "url": "https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909"},
+   "maker": {"name": "Atix Universe", "url": "https://www.atixuniverse.com/ROTOFIELD.html"}
+  },
+  {
+   "id": "rast-sound-newlimit",
+   "category": "neuheiten",
+   "title": "Rast Sound NewLimit",
+   "text": "Limiter mit den Kernfunktionen Peak Touch (kontextabhängige Spitzenbehandlung) und Dynamic Lift (holt Details unter den Spitzen nach vorn), zwei Engines, sechs Charakteren und bis zu 16-fachem Oversampling. VST3, AU und AAX für Windows und macOS.",
+   "price": "Einführungspreis 79 EUR statt 129 EUR (begrenzte Zeit)",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/rast-sound-releases-newlimit-limiter-effect-plugin-for-windows-and-macos/"},
+   "maker": {"name": "Rast Sound", "url": "https://rastsound.com/"}
+  },
+  {
+   "id": "gooey-audio-gooey-delay",
+   "category": "neuheiten",
+   "title": "Gooey Audio Gooey Delay",
+   "text": "Kreatives Delay mit sieben Modi von Eimerketten- und Bandecho-Charakter bis zu granularen Wiederholungen (Eroded Mode) und tonhöhenverschobenem Feedback (Pitch Mode). VST3, AU und AAX für Windows und macOS.",
+   "price": "Einführungspreis 11,99 USD statt 49,99 USD (begrenzte Zeit)",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/gooey-audio-releases-creative-delay-effect-plugin-vst3-au-aax/"},
+   "maker": {"name": "Gooey Audio", "url": "https://gooeyaudio.com/plugins/delay/"}
+  },
+  {
+   "id": "audio-spices-spice-kits",
+   "category": "neuheiten",
+   "title": "Audio Spices Spice Kits",
+   "text": "Virtuelles Drum-Instrument mit fünf akustischen Kits samt eigenem Mix, Kit-Baukasten, Roll Maker für Snare-Wirbel und 40 Grooves, die drei virtuelle Drummer mit unterschiedlichem Stil spielen. VST3, AU und AAX.",
+   "price": "Einführungspreis 49,99 USD statt 69,99 USD (begrenzte Zeit); im Spice Rack für 94,99 USD",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/audio-spices-releases-spice-kits-drum-instrument-for-windows-mac/"}
+  },
+  {
+   "id": "alonso-showcase-2026",
+   "category": "neuheiten",
+   "title": "Alonso Sound Showcase [2026 Edition]",
+   "text": "128 EDM-Presets, aufgeteilt in je 32 Klänge für Serum 2, Diva, Spire und Sylenth1; die Packs gibt es einzeln oder als Sammlung.",
+   "price": "Sammlung 20 USD statt 40 USD, Einzelpacks 10 USD, bis 1. Januar 2027",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/alonso-sound-releases-alonso-showcase-2026-edition/"},
+   "maker": {"name": "Alonso Sound", "url": "https://www.alonso-sound.com/"}
+  },
+  {
+   "id": "mercuriall-ampbox-distortus-maximus-reverb-next",
+   "category": "gitarre",
+   "title": "Mercuriall Ampbox: zwei neue Gratis-Effekte",
+   "text": "Die Amp-Sim-Plattform Ampbox erhält mit Distortus Maximus ein High-Gain-Distortion-Pedal für Rhythmus und Lead sowie mit Reverb Next einen Stereo-Hall. Ampbox läuft als VST2, VST3, AU, AAX und Standalone auf Windows und macOS.",
+   "price": "beide Effekte kostenlos",
+   "source": {"name": "KVR Audio", "url": "https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896"},
+   "maker": {"name": "Mercuriall Audio", "url": "https://mercuriall.com/cms/details_ampbox"}
+  },
+  {
+   "id": "peavey-nashville-400-preamp",
+   "category": "gitarre",
+   "title": "Peavey Nashville 400 Preamp-Pedal",
+   "text": "Neues Mitglied der Legacy-Preamp-Serie: Das Pedal bildet die Vorstufe des Pedal-Steel-Verstärkers Nashville 400/112 samt Werksmodifikationen von 1997 nach und eignet sich als sehr cleaner Preamp für alle E-Instrumente. Aktiver Dreiband-EQ, semiparametrisches Mid Shift, Presence-Regler und Ausgang bis Line-Pegel.",
+   "price": "199,99 USD",
+   "source": {"name": "Premier Guitar", "url": "https://www.premierguitar.com/news/peavey-expands-legacy-preamp-series-with-the-nashville-400-pedal"},
+   "maker": {"name": "Peavey", "url": "https://www.peavey.com"}
+  },
+  {
+   "id": "bognar-st-ultimate",
+   "category": "gitarre",
+   "title": "Bognar Electronics ST-Ultimate – Schlagbrett mit 50 Pickup-Sounds",
+   "text": "Das lötfreie SSS-Pickguard aus Ungarn hält den Audioweg analog, steuert aber Filter, Mix, Phase und Dynamik der Tonabnehmer digital per App; 50 Presets in zehn Bänken sind direkt an der Gitarre abrufbar. Dazu kommen Fünfband-EQ, Drive-Stufe und 9–36 V Versorgung für mehr Headroom.",
+   "price": "993 USD",
+   "source": {"name": "Guitar World", "url": "https://www.guitarworld.com/gear/guitar-pickups/bognar-electronics-st-ultimate"},
+   "maker": {"name": "Bognar Electronics", "url": "https://bognarelectronics.com/product/bognar-pickup-system/"}
+  },
+  {
+   "id": "swivel-audio-sum1-gratis",
+   "category": "deals",
+   "title": "Swivel Audio Sum1 gratis (begrenzte Zeit)",
+   "text": "Neue Konsolen- und Bandmaschinen-Emulation mit Channel-, Bus- und Master-Modus (15- bzw. 30-ips-Tape), zufälliger Kalibrierung pro Kanal und zentraler Steuerung aller Instanzen. VST3 und AAX für macOS und Windows, AU für macOS; die Lizenz bleibt dauerhaft.",
+   "price": "gratis für begrenzte Zeit, Enddatum nicht genannt",
+   "source": {"name": "KVR Audio", "url": "https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908"},
+   "maker": {"name": "Swivel Audio", "url": "https://swivel-audio.com/products/sum1"}
+  },
+  {
+   "id": "venus-theory-forms-tines-free",
+   "category": "deals",
+   "title": "Venus Theory forms:tines Free Edition",
+   "text": "Kostenlose Daumenklavier-Library für den Decent Sampler aus Kalimba und Sansula, teils durch Granular-Synths und Looper geschickt; zwei Layer, Effekte und acht Presets. Die Vollversion mit 30 Presets kostet 10 USD.",
+   "price": "gratis (Name your price)",
+   "source": {"name": "Bedroom Producers Blog", "url": "https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/"},
+   "maker": {"name": "Venus Theory", "url": "https://venustheory.gumroad.com/l/formstinesfree"}
+  },
+  {
+   "id": "empirical-labs-el8-distressor-29-usd",
+   "category": "deals",
+   "title": "Universal Audio Empirical Labs EL8 Distressor für 29 USD",
+   "text": "Die native Distressor-Emulation von Universal Audio (VST3, AU, AAX) ist bei AudioDeluxe um 85 % reduziert.",
+   "price": "29 USD statt 199 USD (−85 %), bis 31.12.2026",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/"},
+   "maker": {"name": "Universal Audio", "url": "https://www.uaudio.com/"}
+  },
+  {
+   "id": "plugin-alliance-umfrage-25-usd",
+   "category": "deals",
+   "title": "Plugin Alliance: 25-USD-Gutschein für fünfminütige Umfrage",
+   "text": "Wer an der Kundenumfrage teilnimmt, erhält einen 25-USD-Code; damit sinken etwa Unfiltered Audio Battalion oder Kirchhoff-EQ im Final Sale auf 24,99 USD. Mindestbestellwert rund 49 USD, nur ein Code pro Bestellung, Newsletter-Anmeldung erforderlich.",
+   "price": "25 USD Rabatt; Final Sale endet 2.1.2027",
+   "source": {"name": "Bedroom Producers Blog", "url": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/"},
+   "maker": {"name": "Plugin Alliance", "url": "https://www.plugin-alliance.com/collections/final-sale-2026"}
+  },
+  {
+   "id": "excite-audio-evolve-dark-matter-39-usd",
+   "category": "deals",
+   "title": "Excite Audio Evolve Dark Matter für 39 USD",
+   "text": "Der samplebasierte Synth für dunkle Elektronik-Sounds ist Plugin of the Week bei Plugin Boutique; Besitzer anderer Evolve-Instrumente zahlen 29 USD, die Lite-Version kostet 19 USD.",
+   "price": "39 USD statt 59 USD (−33 %), bis 4.1.2027",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/excite-audio-evolve-dark-matter-virtual-instrument-on-sale/"},
+   "maker": {"name": "Excite Audio", "url": "https://www.excite-audio.com/evolvedarkmatter"}
+  },
+  {
+   "id": "leap-into-void-new-year-sale",
+   "category": "deals",
+   "title": "Leap Into Void: 40 % auf alle Soundsets",
+   "text": "Mikael Adles Label reduziert seine experimentellen, Ambient- und Cinematic-Soundsets für Absynth, Bazille, Falcon, Alchemy, Repro-5, Serum und Massive.",
+   "price": "−40 % auf alles, bis 11.1.2027",
+   "source": {"name": "Rekkerd", "url": "https://rekkerd.org/leap-into-void-launches-new-year-celebration-soundset-sale/"},
+   "maker": {"name": "Leap Into Void", "url": "https://liv.mikaeladle.se/"}
+  }
+ ]
+}
