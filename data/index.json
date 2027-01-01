@@ -1,5 +1,62 @@
 [
  {
+  "date": "2027-01-01",
+  "items": [
+   {
+    "id": "ace-studio-2-3",
+    "title": "ACE Studio 2.3 – Automation und Gruppenspuren für die KI-Gesangs-DAW"
+   },
+   {
+    "id": "drumlabooh-15",
+    "title": "Drumlabooh 15.0 – freier Drum-Sampler mit Tabla-Kit"
+   },
+   {
+    "id": "midimood-kameleono-2-5",
+    "title": "MIDIMood Kameleono 2.5 – nativ auf Apple Silicon, ohne VST2"
+   },
+   {
+    "id": "gc-audio-producer-channel-advanced-view",
+    "title": "GC Audio Producer Channel – Plugin steuert jetzt alle Hardware-Parameter"
+   },
+   {
+    "id": "jago-audio-embolden",
+    "title": "Jago Audio Embolden – Mix-Enhancer mit sechs Reglern"
+   },
+   {
+    "id": "dubspot-sm-208",
+    "title": "Dubspot SM-208 – Buchla-Music-Easel-Emulation für Desktop und iOS"
+   },
+   {
+    "id": "chaos-audio-stratus-native",
+    "title": "Chaos Audio Stratus Native – Multi-FX-Plattform mit NAM und KI für Mac, iPhone und iPad"
+   },
+   {
+    "id": "voximus-fat-cat-2-gratis",
+    "title": "Voximus Audio Fat Cat 2 – Distortion gratis"
+   },
+   {
+    "id": "zibi-favaro-lxc-90-pan-wr88-gratis",
+    "title": "Zibi Favaro LXC-90 und RMA PAN-WR88 – Reverb und Channel-Strip gratis"
+   },
+   {
+    "id": "tracktion-f-em-39-usd",
+    "title": "Tracktion F.'em für 39 USD"
+   },
+   {
+    "id": "tracktion-dan-dean-essential-bass-19-usd",
+    "title": "Tracktion Dan Dean Essential Bass Collection für 19 USD"
+   },
+   {
+    "id": "monosounds-duovox-39-usd",
+    "title": "Monosounds Duovox für 39 USD"
+   },
+   {
+    "id": "brandon-chapa-seance-808lab-bundle",
+    "title": "Brandon Chapa Séance & 808LAB im Bundle für 9,99 USD"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "items": [
    {
